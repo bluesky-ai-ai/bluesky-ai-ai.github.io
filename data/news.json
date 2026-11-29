@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "올리브영도 뚫렸다…유통업계 개인정보 유출 잇따라",
-      "url": "https://n.news.naver.com/mnews/article/009/0005769866"
+      "title": "축구장 4개 크기에 사람은 50여명뿐…바다 건너온 직구 상자 따라가 보니[르포]",
+      "url": "https://n.news.naver.com/mnews/article/138/0002250235"
     },
     {
-      "title": "증안펀드 가동 결정해도 '속도·규모' 관건…6년 전엔 12영업일 걸렸다",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053050"
+      "title": "소득 줄어도 학원비 지출은 7% 늘었다",
+      "url": "https://n.news.naver.com/mnews/article/056/0012303267"
     },
     {
-      "title": "스테이블코인 대신 '디지털지급토큰'…정부가 '지급'에 방점 찍은 이유",
-      "url": "https://n.news.naver.com/mnews/article/421/0009313283"
+      "title": "10조 증안펀드 가동 채비…“공매도 막아달라” 요구엔 당국 신중",
+      "url": "https://n.news.naver.com/mnews/article/025/0003568628"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012303076"
+      "title": "전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝'",
+      "url": "https://n.news.naver.com/mnews/article/014/0005611116"
     },
     {
-      "title": "\"치킨도 사치다\"…30조 푼다는데 웃지 못하는 삼전 개미들 [분석+]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005358878"
+      "title": "[단독] 삼성전자, 인간형 로봇 ‘공장 투입’ 내년 하반기부터 한다",
+      "url": "https://n.news.naver.com/mnews/article/028/0002834412"
     },
     {
-      "title": "현대차, 소형 전기 SUV '아이오닉 M' 내년 中 출격",
-      "url": "https://n.news.naver.com/mnews/article/015/0005359146"
+      "title": "잇따른 상장 철회 속 수요예측⋯데스틴파워·MDS코리아 등 9社 [IPO 돋보기]",
+      "url": "https://n.news.naver.com/mnews/article/031/0001079302"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001538389"
+      "title": "은행장 인선 이번주 본격화…KB·신한·하나 잇달아 최종 후보 발표",
+      "url": "https://n.news.naver.com/mnews/article/008/0005447768"
     },
     {
-      "title": "국민연금, 9월 말 수익률 13.28%…기금 1664조원",
-      "url": "https://n.news.naver.com/mnews/article/015/0005359182"
+      "title": "한미약품 ‘에페’, 출시 2주 만에 100억원 초도물량 완판…생산 확대 박차",
+      "url": "https://n.news.naver.com/mnews/article/016/0002729823"
     },
     {
-      "title": "정부 “반도체 경기와 금융시장 연계성 높아져”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001207740"
+      "title": "CJ올리브영, 2026 어워즈 발표…글로벌 K뷰티·웰니스 트렌드 조명",
+      "url": "https://n.news.naver.com/mnews/article/003/0014351009"
     },
     {
-      "title": "“차트 보니 울음 터져”…생방 중 울컥한 전문가, 직접 밝힌 이유",
-      "url": "https://n.news.naver.com/mnews/article/018/0006416523"
+      "title": "1년 새 4배 성장한 메모리 시장…올해 1조달러 육박",
+      "url": "https://n.news.naver.com/mnews/article/374/0000546471"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1343.53,
-      "change": 0.56,
-      "change_pct": 0.04
+      "value": 1333.9,
+      "change": -9.63,
+      "change_pct": -0.72
     }
   },
   "gold": {
-    "price_usd": 3668.5,
-    "price_krw": 4928739,
-    "change": 132.7,
-    "change_pct": 3.75
+    "price_usd": 3639.6,
+    "price_krw": 4854862,
+    "change": 103.8,
+    "change_pct": 2.94
   },
-  "updated": "2026-11-28 12:11",
+  "updated": "2026-11-29 10:56",
   "error": null
 }
