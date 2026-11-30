@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "축구장 4개 크기에 사람은 50여명뿐…바다 건너온 직구 상자 따라가 보니[르포]",
-      "url": "https://n.news.naver.com/mnews/article/138/0002250235"
+      "title": "블룸버그 “중국 증시 폭등락도 이 정도까진”…개미들 지쳐 떠난다는 코스피",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770724"
     },
     {
-      "title": "소득 줄어도 학원비 지출은 7% 늘었다",
-      "url": "https://n.news.naver.com/mnews/article/056/0012303267"
+      "title": "이마트24, '올라잇 택배' 론칭…무게·권역 관계없이 균일 요금",
+      "url": "https://n.news.naver.com/mnews/article/421/0009316641"
     },
     {
-      "title": "10조 증안펀드 가동 채비…“공매도 막아달라” 요구엔 당국 신중",
-      "url": "https://n.news.naver.com/mnews/article/025/0003568628"
+      "title": "\"한일 전용 입국심사대 상설화\"…한일경제계, 양국의회에 건의",
+      "url": "https://n.news.naver.com/mnews/article/018/0006417198"
     },
     {
-      "title": "전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝'",
-      "url": "https://n.news.naver.com/mnews/article/014/0005611116"
+      "title": "국립해양박물관, '유럽-동아시아 해상무역 역사' 기획전",
+      "url": "https://n.news.naver.com/mnews/article/001/0016470864"
     },
     {
-      "title": "[단독] 삼성전자, 인간형 로봇 ‘공장 투입’ 내년 하반기부터 한다",
-      "url": "https://n.news.naver.com/mnews/article/028/0002834412"
+      "title": "'직원 심야 소집' 갑질 논란에…DL 7%대 급락[종목 NOW]",
+      "url": "https://n.news.naver.com/mnews/article/014/0005611456"
     },
     {
-      "title": "잇따른 상장 철회 속 수요예측⋯데스틴파워·MDS코리아 등 9社 [IPO 돋보기]",
-      "url": "https://n.news.naver.com/mnews/article/031/0001079302"
+      "title": "셀트리온, 中 쑤저우에 오픈이노베이션센터…韓·中·日 거점망 완성",
+      "url": "https://n.news.naver.com/mnews/article/277/0005849441"
     },
     {
-      "title": "은행장 인선 이번주 본격화…KB·신한·하나 잇달아 최종 후보 발표",
-      "url": "https://n.news.naver.com/mnews/article/008/0005447768"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012303566"
     },
     {
-      "title": "한미약품 ‘에페’, 출시 2주 만에 100억원 초도물량 완판…생산 확대 박차",
-      "url": "https://n.news.naver.com/mnews/article/016/0002729823"
+      "title": "“갚지도, 더 빌리지도 못 해”… ‘고금리 포로’ 영끌·빚투족[이슈&트렌드]",
+      "url": "https://n.news.naver.com/mnews/article/029/0003061793"
     },
     {
-      "title": "CJ올리브영, 2026 어워즈 발표…글로벌 K뷰티·웰니스 트렌드 조명",
-      "url": "https://n.news.naver.com/mnews/article/003/0014351009"
+      "title": "10조원대 증안펀드 납입 결정…20조원대 확대도 검토",
+      "url": "https://n.news.naver.com/mnews/article/015/0005359630"
     },
     {
-      "title": "1년 새 4배 성장한 메모리 시장…올해 1조달러 육박",
-      "url": "https://n.news.naver.com/mnews/article/374/0000546471"
+      "title": "한국거래소도 뚫렸다… 138명 이름·회사 전화번호 유출",
+      "url": "https://n.news.naver.com/mnews/article/469/0000968500"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 4915.68,
-      "change": 204.47,
-      "change_pct": 4.34
+      "value": 5078.95,
+      "change": 163.27,
+      "change_pct": 3.32
     },
     "kosdaq": {
-      "value": 708.99,
-      "change": 53.28,
-      "change_pct": 8.13
+      "value": 730.89,
+      "change": 21.9,
+      "change_pct": 3.09
     },
     "nasdaq": {
       "value": 24129.5,
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1333.9,
-      "change": -9.63,
-      "change_pct": -0.72
+      "value": 1334.48,
+      "change": -9.05,
+      "change_pct": -0.67
     }
   },
   "gold": {
-    "price_usd": 3639.6,
-    "price_krw": 4854862,
-    "change": 103.8,
-    "change_pct": 2.94
+    "price_usd": 3694.1,
+    "price_krw": 4929702,
+    "change": 54.5,
+    "change_pct": 1.5
   },
-  "updated": "2026-11-29 10:56",
+  "updated": "2026-11-30 11:35",
   "error": null
 }
