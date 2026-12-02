@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한화생명도 해킹당했다… 고객·설계사 288명 정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/469/0000968894"
+      "title": "\"400만원 깎아주면 국산 전기차 살래요?\"",
+      "url": "https://n.news.naver.com/mnews/article/052/0002441147"
     },
     {
-      "title": "산업장관, 손실 보전 관련 \"이익 모두 보장은 고통 분담 무색\"",
-      "url": "https://n.news.naver.com/mnews/article/055/0001407249"
+      "title": "파라타항공, 전 좌석 무료 초고속 와이파이 도입…기내 서비스 강화",
+      "url": "https://n.news.naver.com/mnews/article/015/0005361044"
     },
     {
-      "title": "차기 국민은행장에 ‘72년생 젊은피’ 서기원 부행장 발탁",
-      "url": "https://n.news.naver.com/mnews/article/005/0001888377"
+      "title": "최윤범 고려아연 회장, 암참 '대미 투자 리더십상' 수상",
+      "url": "https://n.news.naver.com/mnews/article/014/0005613310"
     },
     {
-      "title": "11월 수출 1216억달러 역대 최대… 반도체만 630억달러",
-      "url": "https://n.news.naver.com/mnews/article/023/0004012710"
+      "title": "올해의 VC는 누구?...인터베스트·위벤처스·패스파인더에이치",
+      "url": "https://n.news.naver.com/mnews/article/092/0002447977"
     },
     {
-      "title": "“AI야, 대출이자 줄여줘”…내년부터 계좌이체·금융상품 가입까지",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418348"
+      "title": "이노션, 대한민국광고대상 최다 대상…제일기획 최다 수상",
+      "url": "https://n.news.naver.com/mnews/article/014/0005612939"
     },
     {
-      "title": "포스코홀딩스, 2500억원 자사주 매입해 전량 소각",
-      "url": "https://n.news.naver.com/mnews/article/016/0002731088"
+      "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
+      "url": "https://n.news.naver.com/mnews/article/023/0004012977"
     },
     {
-      "title": "기아, 11월 27.8만대 판매…9개월 연속 성장세",
-      "url": "https://n.news.naver.com/mnews/article/008/0005449080"
+      "title": "하나은행장에 강성묵 하나금융지주 부회장 내정(재종합)",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419231"
     },
     {
-      "title": "GC그룹, 2027년 정기 임원 인사⋯\"전문성 갖춘 인재 발탁\"",
-      "url": "https://n.news.naver.com/mnews/article/031/0001080028"
+      "title": "“네거티브 규제 도입” 정책평가연구원, AI시대 규제개혁 논의",
+      "url": "https://n.news.naver.com/mnews/article/023/0004013073"
     },
     {
-      "title": "NH투자증권도 뚫렸다··· 외부 해킹에 고객·임직원 5102명 정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/469/0000968801"
+      "title": "탄소 포집·제거 실적도 배출권으로…정부, 신기술 투자 유도",
+      "url": "https://n.news.naver.com/mnews/article/003/0014359421"
     },
     {
-      "title": "출범 10주년 맞은 수협은행 \"종합금융그룹으로 전환\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005448965"
+      "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
+      "url": "https://n.news.naver.com/mnews/article/055/0001407477"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 731.72,
-      "change": -4.83,
-      "change_pct": -0.66
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24479.21,
-      "change": 349.71,
-      "change_pct": 1.45
+      "value": 24619.7,
+      "change": -180.35,
+      "change_pct": -0.73
     },
     "usdkrw": {
-      "value": 1325.67,
-      "change": -5.8,
-      "change_pct": -0.44
+      "value": 1326.03,
+      "change": 2.05,
+      "change_pct": 0.15
     }
   },
   "gold": {
-    "price_usd": 3682.9,
-    "price_krw": 4882309,
-    "change": 17.1,
-    "change_pct": 0.47
+    "price_usd": 3673.6,
+    "price_krw": 4871303,
+    "change": 45.9,
+    "change_pct": 1.27
   },
-  "updated": "2026-12-01 18:48",
+  "updated": "2026-12-03 01:40",
   "error": null
 }
