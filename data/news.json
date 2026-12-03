@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "\"400만원 깎아주면 국산 전기차 살래요?\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002441147"
+      "title": "추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005361766"
     },
     {
-      "title": "파라타항공, 전 좌석 무료 초고속 와이파이 도입…기내 서비스 강화",
-      "url": "https://n.news.naver.com/mnews/article/015/0005361044"
+      "title": "순자산 상·하위 20% 격차 48배...자산 불평등 역대 최고",
+      "url": "https://n.news.naver.com/mnews/article/052/0002441745"
     },
     {
-      "title": "최윤범 고려아연 회장, 암참 '대미 투자 리더십상' 수상",
-      "url": "https://n.news.naver.com/mnews/article/014/0005613310"
+      "title": "하나증권, 각자대표 체제로 전환…정영균·박재현 사장 후보 추천",
+      "url": "https://n.news.naver.com/mnews/article/366/0001209285"
     },
     {
-      "title": "올해의 VC는 누구?...인터베스트·위벤처스·패스파인더에이치",
-      "url": "https://n.news.naver.com/mnews/article/092/0002447977"
+      "title": "최태원 장녀 최윤정, 부문장 승진…SK수펙스 글로벌 R&D 지원팀 합류",
+      "url": "https://n.news.naver.com/mnews/article/421/0009325163"
     },
     {
-      "title": "이노션, 대한민국광고대상 최다 대상…제일기획 최다 수상",
-      "url": "https://n.news.naver.com/mnews/article/014/0005612939"
+      "title": "\"디지털자산 혁신 논의 집어삼킨 금융위 지분제한…정신 나간 발상\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419780"
     },
     {
-      "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-      "url": "https://n.news.naver.com/mnews/article/023/0004012977"
+      "title": "강승준 신보 이사장 \"내년 보증 80조원 이상으로 확대\"",
+      "url": "https://n.news.naver.com/mnews/article/079/0004216621"
     },
     {
-      "title": "하나은행장에 강성묵 하나금융지주 부회장 내정(재종합)",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419231"
+      "title": "통합 대한항공, 항공편 1.5배로…인천 환승·화물 시너지 노린다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005361724"
     },
     {
-      "title": "“네거티브 규제 도입” 정책평가연구원, AI시대 규제개혁 논의",
-      "url": "https://n.news.naver.com/mnews/article/023/0004013073"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000932591"
     },
     {
-      "title": "탄소 포집·제거 실적도 배출권으로…정부, 신기술 투자 유도",
-      "url": "https://n.news.naver.com/mnews/article/003/0014359421"
+      "title": "AI가 만약 코인 암호 풀면?…비트코인 11% 급락한 5만2000달러로",
+      "url": "https://n.news.naver.com/mnews/article/015/0005361770"
     },
     {
-      "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
-      "url": "https://n.news.naver.com/mnews/article/055/0001407477"
+      "title": "SK그룹, 4년 만에 세 자릿수 임원 인사…리밸런싱 넘어 '성장 모드'[종합]",
+      "url": "https://n.news.naver.com/mnews/article/031/0001080873"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5348.86,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 732.2,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24619.7,
-      "change": -180.35,
-      "change_pct": -0.73
+      "value": 24763.49,
+      "change": 74.48,
+      "change_pct": 0.3
     },
     "usdkrw": {
-      "value": 1326.03,
-      "change": 2.05,
-      "change_pct": 0.15
+      "value": 1318.2,
+      "change": -9.28,
+      "change_pct": -0.7
     }
   },
   "gold": {
-    "price_usd": 3673.6,
-    "price_krw": 4871303,
-    "change": 45.9,
-    "change_pct": 1.27
+    "price_usd": 3772.5,
+    "price_krw": 4972909,
+    "change": 93.0,
+    "change_pct": 2.53
   },
-  "updated": "2026-12-03 01:40",
+  "updated": "2026-12-04 05:57",
   "error": null
 }
