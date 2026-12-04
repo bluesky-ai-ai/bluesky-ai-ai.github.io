@@ -1,11 +1,11 @@
 {
-  "temp": 2.9,
-  "condition": "2.9°",
+  "temp": 6.4,
+  "condition": "6.4°",
   "high": 11.0,
   "low": 2.0,
-  "humidity": 87,
-  "wind": "0.3m/s",
+  "humidity": 72,
+  "wind": "0.7m/s",
   "city": "서울",
-  "updated": "2026-12-04 05:57",
+  "updated": "2026-12-04 19:35",
   "error": null
 }

@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005361766"
+      "title": "삼전닉스 부사장 ‘수출 1조달러’ 훈장",
+      "url": "https://n.news.naver.com/mnews/article/021/0002837708"
     },
     {
-      "title": "순자산 상·하위 20% 격차 48배...자산 불평등 역대 최고",
-      "url": "https://n.news.naver.com/mnews/article/052/0002441745"
+      "title": "대한항공, 美 글로벌 트래블러 선정 '2026 올해의 항공사'",
+      "url": "https://n.news.naver.com/mnews/article/448/0000655340"
     },
     {
-      "title": "하나증권, 각자대표 체제로 전환…정영균·박재현 사장 후보 추천",
-      "url": "https://n.news.naver.com/mnews/article/366/0001209285"
+      "title": "HUG, 미분양관리지역 5곳 지정…천안·거제 추가",
+      "url": "https://n.news.naver.com/mnews/article/001/0016481085"
     },
     {
-      "title": "최태원 장녀 최윤정, 부문장 승진…SK수펙스 글로벌 R&D 지원팀 합류",
-      "url": "https://n.news.naver.com/mnews/article/421/0009325163"
+      "title": "非은행 강화 … 기업銀, KDB생명 인수 추진",
+      "url": "https://n.news.naver.com/mnews/article/009/0005773588"
     },
     {
-      "title": "\"디지털자산 혁신 논의 집어삼킨 금융위 지분제한…정신 나간 발상\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419780"
+      "title": "김형년 두나무 부회장, 네이버와 결합 심사 결과 앞두고 사의",
+      "url": "https://n.news.naver.com/mnews/article/003/0014362423"
     },
     {
-      "title": "강승준 신보 이사장 \"내년 보증 80조원 이상으로 확대\"",
-      "url": "https://n.news.naver.com/mnews/article/079/0004216621"
+      "title": "CJ제일제당 새 식품 수장에 박린 대표... “K푸드 글로벌 공략”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001209501"
     },
     {
-      "title": "통합 대한항공, 항공편 1.5배로…인천 환승·화물 시너지 노린다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005361724"
+      "title": "\"AI에 뚫릴라\"…美정부·빅테크, 2030년 대비 '암호 교체' 서두른다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006420077"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000932591"
+      "title": "현대차 모셔널, 미국서 운전자 없는 로보택시 상용화",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448252"
     },
     {
-      "title": "AI가 만약 코인 암호 풀면?…비트코인 11% 급락한 5만2000달러로",
-      "url": "https://n.news.naver.com/mnews/article/015/0005361770"
+      "title": "삼양식품, 중남미 시장 공략 박차…멕시코 성장세, 브라질에도 거점",
+      "url": "https://n.news.naver.com/mnews/article/448/0000655107"
     },
     {
-      "title": "SK그룹, 4년 만에 세 자릿수 임원 인사…리밸런싱 넘어 '성장 모드'[종합]",
-      "url": "https://n.news.naver.com/mnews/article/031/0001080873"
+      "title": "서부발전, '1조 3천억 원 규모' 오만 두큼 가스복합발전 착공[네트]",
+      "url": "https://n.news.naver.com/mnews/article/052/0002442175"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5348.86,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01
     },
     "kosdaq": {
-      "value": 732.2,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 711.39,
+      "change": -44.74,
+      "change_pct": -5.92
     },
     "nasdaq": {
-      "value": 24763.49,
-      "change": 74.48,
-      "change_pct": 0.3
+      "value": 24773.02,
+      "change": 84.01,
+      "change_pct": 0.34
     },
     "usdkrw": {
-      "value": 1318.2,
-      "change": -9.28,
-      "change_pct": -0.7
+      "value": 1321.96,
+      "change": -3.62,
+      "change_pct": -0.27
     }
   },
   "gold": {
-    "price_usd": 3772.5,
-    "price_krw": 4972909,
-    "change": 93.0,
-    "change_pct": 2.53
+    "price_usd": 3666.6,
+    "price_krw": 4847098,
+    "change": -104.3,
+    "change_pct": -2.77
   },
-  "updated": "2026-12-04 05:57",
+  "updated": "2026-12-04 19:35",
   "error": null
 }
