@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "삼전닉스 부사장 ‘수출 1조달러’ 훈장",
-      "url": "https://n.news.naver.com/mnews/article/021/0002837708"
+      "title": "OECD, 내년 韓 성장 전망 2.6→3.1% 상향…올해는 3.8%",
+      "url": "https://n.news.naver.com/mnews/article/003/0014364869"
     },
     {
-      "title": "대한항공, 美 글로벌 트래블러 선정 '2026 올해의 항공사'",
-      "url": "https://n.news.naver.com/mnews/article/448/0000655340"
+      "title": "이 대통령, ‘무역의 날’ 기념식 참석…수출 1조 달러 달성 노고 격려",
+      "url": "https://n.news.naver.com/mnews/article/056/0012306856"
     },
     {
-      "title": "HUG, 미분양관리지역 5곳 지정…천안·거제 추가",
-      "url": "https://n.news.naver.com/mnews/article/001/0016481085"
+      "title": "비트코인 5만달러 방어선 붕괴…ETF 자금 이탈 직격탄",
+      "url": "https://n.news.naver.com/mnews/article/417/0001166829"
     },
     {
-      "title": "非은행 강화 … 기업銀, KDB생명 인수 추진",
-      "url": "https://n.news.naver.com/mnews/article/009/0005773588"
+      "title": "김정남 신한은행장 후보 “가계대출 수익 감소, 기업금융·비이자·AI로 메운다”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001209366"
     },
     {
-      "title": "김형년 두나무 부회장, 네이버와 결합 심사 결과 앞두고 사의",
-      "url": "https://n.news.naver.com/mnews/article/003/0014362423"
+      "title": "스마트폰부터 전투기까지…'산업의 비타민' 희토류의 비밀 [핫쿨기술]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006420587"
     },
     {
-      "title": "CJ제일제당 새 식품 수장에 박린 대표... “K푸드 글로벌 공략”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001209501"
+      "title": "5차 국가철도망 구축계획에 인천시 5개 건의사업 모두 반영",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852120"
     },
     {
-      "title": "\"AI에 뚫릴라\"…美정부·빅테크, 2030년 대비 '암호 교체' 서두른다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006420077"
+      "title": "증시 급락에 직격탄... 3분기 증권사 순이익 60% 급감",
+      "url": "https://n.news.naver.com/mnews/article/023/0004013436"
     },
     {
-      "title": "현대차 모셔널, 미국서 운전자 없는 로보택시 상용화",
-      "url": "https://n.news.naver.com/mnews/article/092/0002448252"
+      "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016481644"
     },
     {
-      "title": "삼양식품, 중남미 시장 공략 박차…멕시코 성장세, 브라질에도 거점",
-      "url": "https://n.news.naver.com/mnews/article/448/0000655107"
+      "title": "주가 누르면 세금 더 낸다…저PBR株 반란 시작될까[갈림길 선 코스피①]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014365088"
     },
     {
-      "title": "서부발전, '1조 3천억 원 규모' 오만 두큼 가스복합발전 착공[네트]",
-      "url": "https://n.news.naver.com/mnews/article/052/0002442175"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000932806"
     }
   ],
   "stocks": {
@@ -53,22 +53,22 @@
       "change_pct": -5.92
     },
     "nasdaq": {
-      "value": 24773.02,
-      "change": 84.01,
-      "change_pct": 0.34
+      "value": 24186.78,
+      "change": -586.24,
+      "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1321.96,
-      "change": -3.62,
-      "change_pct": -0.27
+      "value": 1316.39,
+      "change": -9.19,
+      "change_pct": -0.69
     }
   },
   "gold": {
-    "price_usd": 3666.6,
-    "price_krw": 4847098,
-    "change": -104.3,
-    "change_pct": -2.77
+    "price_usd": 3820.1,
+    "price_krw": 5028741,
+    "change": 49.2,
+    "change_pct": 1.3
   },
-  "updated": "2026-12-04 19:35",
+  "updated": "2026-12-05 11:50",
   "error": null
 }
