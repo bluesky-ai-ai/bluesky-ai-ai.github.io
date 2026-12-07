@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "AI발 위협에 비트코인 5만 달러 붕괴…가상시장 패닉",
-      "url": "https://n.news.naver.com/mnews/article/021/0002837812"
+      "title": "수출입은행, 아시아 넘어 중남미 광물사업 금융협력 확대",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451519"
     },
     {
-      "title": "신한금융, '부장 노하우' 담은 AI 에이전트 개발…내년 그룹 전반 확대",
-      "url": "https://n.news.naver.com/mnews/article/003/0014365692"
+      "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016483536"
     },
     {
-      "title": "은행권 수신금리 경쟁 치열…KB·우리 이어 하나도 인상",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451249"
+      "title": "현대차그룹·지리차 격차, 非 중국 전기차 시장서 8만대도 깨져…거세지는 中 공세",
+      "url": "https://n.news.naver.com/mnews/article/016/0002733369"
     },
     {
-      "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
-      "url": "https://n.news.naver.com/mnews/article/055/0001408392"
+      "title": "스타트업 성장 돕는다…신한금융 '2026 신한 퓨처스랩 데모데이' 개최",
+      "url": "https://n.news.naver.com/mnews/article/018/0006421130"
     },
     {
-      "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-      "url": "https://n.news.naver.com/mnews/article/001/0016482323"
+      "title": "LG엔솔, 사이버 공격에 \"국내 포함 글로벌 생산시설 활동 중단\"",
+      "url": "https://n.news.naver.com/mnews/article/079/0004217510"
     },
     {
-      "title": "증시 호황에 한국 부자 50만명 돌파…금융자산 100억 미만이 주도",
-      "url": "https://n.news.naver.com/mnews/article/014/0005614757"
+      "title": "대전교통공사, AI로 17년 정비기록 분석…철도안전 혁신대회 대상",
+      "url": "https://n.news.naver.com/mnews/article/003/0014367265"
     },
     {
-      "title": "쿠팡, 경남 산청서 '온동네 케어' 개최…700여명 진료",
-      "url": "https://n.news.naver.com/mnews/article/030/0003493622"
+      "title": "자본시장 대전환위 “유진의 다올證 인수, 코리아 디스카운트 사례”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690038"
     },
     {
-      "title": "11번가 개인정보 7485명분 유출…피해자 대부분 판매자",
-      "url": "https://n.news.naver.com/mnews/article/015/0005362334"
+      "title": "\"가격 더 내렸네요\"…강남 3구 두 달째 하락 거래 더 많았다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005362609"
     },
     {
-      "title": "“양대 시장 매도 사이드카에도 아직”…1조원 모은 증안펀드, 언제 투입되나 [증시레이더]",
-      "url": "https://n.news.naver.com/mnews/article/138/0002251127"
+      "title": "국토부, 도심항공교통 초기 운영기준 마련…2028년 서비스 개시",
+      "url": "https://n.news.naver.com/mnews/article/001/0016483807"
     },
     {
-      "title": "12만원 더 벌었는데 쓸 돈 4만원 감소",
-      "url": "https://n.news.naver.com/mnews/article/029/0003062912"
+      "title": "제주 탑동 도시재생혁신지구 선정…전국 24곳 국비 지원",
+      "url": "https://n.news.naver.com/mnews/article/018/0006421216"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01
+      "value": 5292.05,
+      "change": 50.5,
+      "change_pct": 0.96
     },
     "kosdaq": {
-      "value": 711.39,
-      "change": -44.74,
-      "change_pct": -5.92
+      "value": 715.7,
+      "change": 4.31,
+      "change_pct": 0.61
     },
     "nasdaq": {
       "value": 24186.78,
@@ -58,17 +58,17 @@
       "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1322.7,
-      "change": 6.31,
-      "change_pct": 0.48
+      "value": 1315.88,
+      "change": -0.51,
+      "change_pct": -0.04
     }
   },
   "gold": {
-    "price_usd": 3783.3,
-    "price_krw": 5004170,
-    "change": 12.4,
-    "change_pct": 0.33
+    "price_usd": 3797.9,
+    "price_krw": 4997580,
+    "change": 14.6,
+    "change_pct": 0.39
   },
-  "updated": "2026-12-06 11:12",
+  "updated": "2026-12-07 11:24",
   "error": null
 }
