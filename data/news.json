@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "수출입은행, 아시아 넘어 중남미 광물사업 금융협력 확대",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451519"
+      "title": "블랙록·피델리티 등 9개사, 비트코인 암호체계 전환에 자금지원",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448634"
     },
     {
-      "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016483536"
+      "title": "최태원 회장, 대구 대학 총장들과 AI 전환 논의…“유출되는 인재 머무르게 해야”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002734153"
     },
     {
-      "title": "현대차그룹·지리차 격차, 非 중국 전기차 시장서 8만대도 깨져…거세지는 中 공세",
-      "url": "https://n.news.naver.com/mnews/article/016/0002733369"
+      "title": "커피빈, '커피서울'로 브랜드명 변경…직영 체제·멤버십 혜택 유지",
+      "url": "https://n.news.naver.com/mnews/article/015/0005363282"
     },
     {
-      "title": "스타트업 성장 돕는다…신한금융 '2026 신한 퓨처스랩 데모데이' 개최",
-      "url": "https://n.news.naver.com/mnews/article/018/0006421130"
+      "title": "코오롱티슈진, 임상 실패 후 첫 메시지…“가능성 확인, 도전 계속”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001210125"
     },
     {
-      "title": "LG엔솔, 사이버 공격에 \"국내 포함 글로벌 생산시설 활동 중단\"",
-      "url": "https://n.news.naver.com/mnews/article/079/0004217510"
+      "title": "대한항공, 자기주도형 비행 리뷰 플랫폼 도입…\"운항 안전 강화\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016485505"
     },
     {
-      "title": "대전교통공사, AI로 17년 정비기록 분석…철도안전 혁신대회 대상",
-      "url": "https://n.news.naver.com/mnews/article/003/0014367265"
+      "title": "은행연합회, 은행권 공동 ATM 설치 4→8곳 확대",
+      "url": "https://n.news.naver.com/mnews/article/001/0016486954"
     },
     {
-      "title": "자본시장 대전환위 “유진의 다올證 인수, 코리아 디스카운트 사례”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004690038"
+      "title": "번스타인 \"메모리값 정점 임박\"…마이크론·샌디스크 급락",
+      "url": "https://n.news.naver.com/mnews/article/001/0016485365"
     },
     {
-      "title": "\"가격 더 내렸네요\"…강남 3구 두 달째 하락 거래 더 많았다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005362609"
+      "title": "한-카타르 전략협의회서 에너지·첨단산업 협력 논의",
+      "url": "https://n.news.naver.com/mnews/article/001/0016486825"
     },
     {
-      "title": "국토부, 도심항공교통 초기 운영기준 마련…2028년 서비스 개시",
-      "url": "https://n.news.naver.com/mnews/article/001/0016483807"
+      "title": "5000억 달러 경상흑자 전망에도 외국인은 ‘셀코리아’…서학개미도 대폭 증가",
+      "url": "https://n.news.naver.com/mnews/article/005/0001889878"
     },
     {
-      "title": "제주 탑동 도시재생혁신지구 선정…전국 24곳 국비 지원",
-      "url": "https://n.news.naver.com/mnews/article/018/0006421216"
+      "title": "“계약 끝났으니 장려금 못 줘”…시디즈, 공정위 제재",
+      "url": "https://n.news.naver.com/mnews/article/029/0003063366"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5292.05,
-      "change": 50.5,
-      "change_pct": 0.96
+      "value": 5328.41,
+      "change": 104.47,
+      "change_pct": 2.0
     },
     "kosdaq": {
-      "value": 715.7,
-      "change": 4.31,
-      "change_pct": 0.61
+      "value": 729.53,
+      "change": 22.26,
+      "change_pct": 3.15
     },
     "nasdaq": {
-      "value": 24186.78,
-      "change": -586.24,
-      "change_pct": -2.37
+      "value": 23826.04,
+      "change": -360.74,
+      "change_pct": -1.49
     },
     "usdkrw": {
-      "value": 1315.88,
-      "change": -0.51,
-      "change_pct": -0.04
+      "value": 1321.28,
+      "change": 5.37,
+      "change_pct": 0.41
     }
   },
   "gold": {
-    "price_usd": 3797.9,
-    "price_krw": 4997580,
-    "change": 14.6,
-    "change_pct": 0.39
+    "price_usd": 3809.3,
+    "price_krw": 5033151,
+    "change": 24.5,
+    "change_pct": 0.65
   },
-  "updated": "2026-12-07 11:24",
+  "updated": "2026-12-08 16:02",
   "error": null
 }
