@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "블랙록·피델리티 등 9개사, 비트코인 암호체계 전환에 자금지원",
-      "url": "https://n.news.naver.com/mnews/article/092/0002448634"
+      "title": "온누리상품권 10% 할인…200만원어치 최대 183만원까지 할인",
+      "url": "https://n.news.naver.com/mnews/article/022/0004181675"
     },
     {
-      "title": "최태원 회장, 대구 대학 총장들과 AI 전환 논의…“유출되는 인재 머무르게 해야”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002734153"
+      "title": "한국인 '기대 수명' 역대 최고치…남 81.2세, 여 86.9세",
+      "url": "https://n.news.naver.com/mnews/article/057/0001981879"
     },
     {
-      "title": "커피빈, '커피서울'로 브랜드명 변경…직영 체제·멤버십 혜택 유지",
-      "url": "https://n.news.naver.com/mnews/article/015/0005363282"
+      "title": "삼성SDI, 차세대 각형 배터리 기술로 대한민국 기술대상 ‘대통령상’ 수상",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690910"
     },
     {
-      "title": "코오롱티슈진, 임상 실패 후 첫 메시지…“가능성 확인, 도전 계속”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210125"
+      "title": "문혁수 LG이노텍 사장, 해동기술상 수상",
+      "url": "https://n.news.naver.com/mnews/article/018/0006422740"
     },
     {
-      "title": "대한항공, 자기주도형 비행 리뷰 플랫폼 도입…\"운항 안전 강화\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016485505"
+      "title": "\"싸게 팔면 납품 안 줘\"...크라운제과, 과징금 9800만원 등 공정위 제재",
+      "url": "https://n.news.naver.com/mnews/article/437/0000524697"
     },
     {
-      "title": "은행연합회, 은행권 공동 ATM 설치 4→8곳 확대",
-      "url": "https://n.news.naver.com/mnews/article/001/0016486954"
+      "title": "관세청 내년 예산 7319억원…마약 밀반입 차단·AI 관세행정 혁신에 집중 투자",
+      "url": "https://n.news.naver.com/mnews/article/015/0005363305"
     },
     {
-      "title": "번스타인 \"메모리값 정점 임박\"…마이크론·샌디스크 급락",
-      "url": "https://n.news.naver.com/mnews/article/001/0016485365"
+      "title": "올리브영, 무신사 입점 방해 의혹 반박…\"여론몰이로 시장 경쟁 왜곡\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009335326"
     },
     {
-      "title": "한-카타르 전략협의회서 에너지·첨단산업 협력 논의",
-      "url": "https://n.news.naver.com/mnews/article/001/0016486825"
+      "title": "철도노조, 오늘 밤 9시 ‘최종 시한’…진전 없으면 10일 총파업",
+      "url": "https://n.news.naver.com/mnews/article/016/0002734312"
     },
     {
-      "title": "5000억 달러 경상흑자 전망에도 외국인은 ‘셀코리아’…서학개미도 대폭 증가",
-      "url": "https://n.news.naver.com/mnews/article/005/0001889878"
+      "title": "싼타페 '개뼈다귀' 램프 확 바꼈다…신형 디자인 보니",
+      "url": "https://n.news.naver.com/mnews/article/018/0006422481"
     },
     {
-      "title": "“계약 끝났으니 장려금 못 줘”…시디즈, 공정위 제재",
-      "url": "https://n.news.naver.com/mnews/article/029/0003063366"
+      "title": "한화오션, LNG선 10척 3조2222억원 수주…창사 이래 최대 상선 계약",
+      "url": "https://n.news.naver.com/mnews/article/016/0002734439"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5328.41,
-      "change": 104.47,
-      "change_pct": 2.0
+      "value": 5273.12,
+      "change": -55.29,
+      "change_pct": -1.04
     },
     "kosdaq": {
-      "value": 729.53,
-      "change": 22.26,
-      "change_pct": 3.15
+      "value": 726.97,
+      "change": -2.56,
+      "change_pct": -0.35
     },
     "nasdaq": {
-      "value": 23826.04,
-      "change": -360.74,
-      "change_pct": -1.49
+      "value": 24026.11,
+      "change": 200.07,
+      "change_pct": 0.84
     },
     "usdkrw": {
-      "value": 1321.28,
-      "change": 5.37,
-      "change_pct": 0.41
+      "value": 1318.38,
+      "change": 6.67,
+      "change_pct": 0.51
     }
   },
   "gold": {
-    "price_usd": 3809.3,
-    "price_krw": 5033151,
-    "change": 24.5,
-    "change_pct": 0.65
+    "price_usd": 3794.3,
+    "price_krw": 5002329,
+    "change": -2.8,
+    "change_pct": -0.07
   },
-  "updated": "2026-12-08 16:02",
+  "updated": "2026-12-09 14:28",
   "error": null
 }
