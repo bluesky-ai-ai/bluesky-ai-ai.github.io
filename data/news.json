@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "석유가격 최고제 6개월만에 60원 내려…2주후 또 조정",
-      "url": "https://n.news.naver.com/mnews/article/437/0000525185"
+      "title": "대방어·딸기 할인…연말 선물용 굿즈도 풍성[이번주뭘살까]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016495045"
     },
     {
-      "title": "두산, 태국 하이엔드 CCL 공장 착공…韓·中 이어 3각 생산체계 시동",
-      "url": "https://n.news.naver.com/mnews/article/421/0009340648"
+      "title": "이재용 아들 이지호, 해외 파병 자원…UAE서 통역장교로 복무한다",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836414"
     },
     {
-      "title": "여수 석유화학 구조재편 본격화…4사 총괄계약 의결",
-      "url": "https://n.news.naver.com/mnews/article/277/0005854897"
+      "title": "환율, AI 불안에 1320원대 반등…1330원서 상승 제한 전망",
+      "url": "https://n.news.naver.com/mnews/article/123/0002395995"
     },
     {
-      "title": "던킨 가맹점주, 차액가맹금 반환 소송 1심 패소",
-      "url": "https://n.news.naver.com/mnews/article/052/0002445555"
+      "title": "조원태, 한진칼 최대주주 탈환..우호지분에 경영권 굳건",
+      "url": "https://n.news.naver.com/mnews/article/014/0005618026"
     },
     {
-      "title": "외국인자금 10개월째 순유출…증권시장서 152.5억달러 빠져나가",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855267"
+      "title": "미국 대형 퇴직 연금 업체 사이버 사고...9일째 차질",
+      "url": "https://n.news.naver.com/mnews/article/052/0002445740"
     },
     {
-      "title": "양자위협에 비트코인 하드포크?…美의회, ETF 투자자 보호 나섰다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006423721"
+      "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
+      "url": "https://n.news.naver.com/mnews/article/015/0005364969"
     },
     {
-      "title": "올해 돈에 대한 대표 감정은 '만족'…85%는 '아쉬움' 경험",
-      "url": "https://n.news.naver.com/mnews/article/001/0016494318"
+      "title": "주유소 기름값 30주째 하락…석유 최고가격 60원 인하",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935512"
     },
     {
-      "title": "중기부, ‘올해의 K-스타트업’ 우승에 AI 스타트업 트레이스위브",
-      "url": "https://n.news.naver.com/mnews/article/421/0009340733"
+      "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호도 털려",
+      "url": "https://n.news.naver.com/mnews/article/023/0004015000"
     },
     {
-      "title": "예탁원 \"해킹 공격으로 주주 63명 개인정보 유출\"",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083185"
+      "title": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
+      "url": "https://n.news.naver.com/mnews/article/001/0016495171"
     },
     {
-      "title": "이재용 장남 이지호, UAE 복무 자원…美 국적포기 이어 중동파병",
-      "url": "https://n.news.naver.com/mnews/article/660/0000123366"
+      "title": "현대차그룹, 협력사에 8.5조 상생 지원",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691839"
     }
   ],
   "stocks": {
@@ -53,22 +53,22 @@
       "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03
+      "value": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1324.42,
-      "change": 7.32,
-      "change_pct": 0.56
+      "value": 1323.7,
+      "change": -2.21,
+      "change_pct": -0.17
     }
   },
   "gold": {
-    "price_usd": 3750.5,
-    "price_krw": 4967237,
-    "change": 4.7,
-    "change_pct": 0.13
+    "price_usd": 3743.7,
+    "price_krw": 4955535,
+    "change": -2.1,
+    "change_pct": -0.06
   },
-  "updated": "2026-12-11 19:50",
+  "updated": "2026-12-12 19:56",
   "error": null
 }
