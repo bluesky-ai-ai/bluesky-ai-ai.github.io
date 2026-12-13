@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "대방어·딸기 할인…연말 선물용 굿즈도 풍성[이번주뭘살까]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016495045"
+      "title": "DL이앤씨 ‘한밤 소집’ 이전엔 현실판 김 부장 있었다",
+      "url": "https://n.news.naver.com/mnews/article/056/0012311984"
     },
     {
-      "title": "이재용 아들 이지호, 해외 파병 자원…UAE서 통역장교로 복무한다",
-      "url": "https://n.news.naver.com/mnews/article/028/0002836414"
+      "title": "BNK금융그룹, 자회사 5곳 CEO 최종 후보 선정",
+      "url": "https://n.news.naver.com/mnews/article/003/0014379485"
     },
     {
-      "title": "환율, AI 불안에 1320원대 반등…1330원서 상승 제한 전망",
-      "url": "https://n.news.naver.com/mnews/article/123/0002395995"
+      "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211322"
     },
     {
-      "title": "조원태, 한진칼 최대주주 탈환..우호지분에 경영권 굳건",
-      "url": "https://n.news.naver.com/mnews/article/014/0005618026"
+      "title": "가상자산 수탁사도 장외거래 중개…FIU, KDAC 변경신고 수리",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496287"
     },
     {
-      "title": "미국 대형 퇴직 연금 업체 사이버 사고...9일째 차질",
-      "url": "https://n.news.naver.com/mnews/article/052/0002445740"
+      "title": "국산 승용차 판매 급감에 꺾인 소비 회복세…3분기 실질 소매판매 역성장",
+      "url": "https://n.news.naver.com/mnews/article/014/0005618237"
     },
     {
-      "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364969"
+      "title": "이중근 회장 “10월 24일 유엔데이, 국경일로 지정해야”",
+      "url": "https://n.news.naver.com/mnews/article/020/0003769358"
     },
     {
-      "title": "주유소 기름값 30주째 하락…석유 최고가격 60원 인하",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935512"
+      "title": "회계사 시험 부정행위 땐 10년 응시 제한 검토한다",
+      "url": "https://n.news.naver.com/mnews/article/020/0003769338"
     },
     {
-      "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호도 털려",
-      "url": "https://n.news.naver.com/mnews/article/023/0004015000"
+      "title": "사람처럼 표정 바꾸고 눈 맞춰…LG디스플레이, 휴머노이드전용 디스플레이 첫 선",
+      "url": "https://n.news.naver.com/mnews/article/020/0003769345"
     },
     {
-      "title": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
-      "url": "https://n.news.naver.com/mnews/article/001/0016495171"
+      "title": "\"세 부담 무서워\"…올해 '서울 20년 넘게 보유' 매도 역대 최다",
+      "url": "https://n.news.naver.com/mnews/article/421/0009342286"
     },
     {
-      "title": "현대차그룹, 협력사에 8.5조 상생 지원",
-      "url": "https://n.news.naver.com/mnews/article/011/0004691839"
+      "title": "국토장관 “서울 주택시장 안정 아냐”…토허제 연장 무게",
+      "url": "https://n.news.naver.com/mnews/article/011/0004692323"
     }
   ],
   "stocks": {
@@ -66,9 +66,9 @@
   "gold": {
     "price_usd": 3743.7,
     "price_krw": 4955535,
-    "change": -2.1,
-    "change_pct": -0.06
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-12 19:56",
+  "updated": "2026-12-13 18:01",
   "error": null
 }
