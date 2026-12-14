@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "DL이앤씨 ‘한밤 소집’ 이전엔 현실판 김 부장 있었다",
-      "url": "https://n.news.naver.com/mnews/article/056/0012311984"
+      "title": "엘리베이터 타고 현관 앞까지…GS건설·한진, 로봇택배 협약",
+      "url": "https://n.news.naver.com/mnews/article/011/0004692662"
     },
     {
-      "title": "BNK금융그룹, 자회사 5곳 CEO 최종 후보 선정",
-      "url": "https://n.news.naver.com/mnews/article/003/0014379485"
+      "title": "삼성전자 반도체 부문, 스마트글래스 ‘조건부 반입 허용’",
+      "url": "https://n.news.naver.com/mnews/article/056/0012312599"
     },
     {
-      "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211322"
+      "title": "코스피, 외국인 1조원 가까운 순매도에도 저가매수세에 5130선 회복…코스닥 3%대 급등 [투자360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002736806"
     },
     {
-      "title": "가상자산 수탁사도 장외거래 중개…FIU, KDAC 변경신고 수리",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496287"
+      "title": "보험 상품설명서, 첫 장만 봐도 '보험료·보장' 한눈에",
+      "url": "https://n.news.naver.com/mnews/article/214/0001541970"
     },
     {
-      "title": "국산 승용차 판매 급감에 꺾인 소비 회복세…3분기 실질 소매판매 역성장",
-      "url": "https://n.news.naver.com/mnews/article/014/0005618237"
+      "title": "다시 추진되는 인뱅·저축銀 공동대출…업계 셈법은 제각각",
+      "url": "https://n.news.naver.com/mnews/article/014/0005618367"
     },
     {
-      "title": "이중근 회장 “10월 24일 유엔데이, 국경일로 지정해야”",
-      "url": "https://n.news.naver.com/mnews/article/020/0003769358"
+      "title": "경제계, 정년 연장안 반대 공동성명 \"청년 신규 채용 문 닫힐 것\"",
+      "url": "https://n.news.naver.com/mnews/article/469/0000971331"
     },
     {
-      "title": "회계사 시험 부정행위 땐 10년 응시 제한 검토한다",
-      "url": "https://n.news.naver.com/mnews/article/020/0003769338"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/214/0001541952"
     },
     {
-      "title": "사람처럼 표정 바꾸고 눈 맞춰…LG디스플레이, 휴머노이드전용 디스플레이 첫 선",
-      "url": "https://n.news.naver.com/mnews/article/020/0003769345"
+      "title": "900개 넘던 매장 70% 이상 사라졌다…저가 커피에 밀린 토종 브랜드",
+      "url": "https://n.news.naver.com/mnews/article/277/0005856171"
     },
     {
-      "title": "\"세 부담 무서워\"…올해 '서울 20년 넘게 보유' 매도 역대 최다",
-      "url": "https://n.news.naver.com/mnews/article/421/0009342286"
+      "title": "수출입은행, 딥엑스에 200억원 직접투자…“피지컬 AI로 보폭 넓힌다”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002736812"
     },
     {
-      "title": "국토장관 “서울 주택시장 안정 아냐”…토허제 연장 무게",
-      "url": "https://n.news.naver.com/mnews/article/011/0004692323"
+      "title": "한국은행, 13년 만에 실물 金 350㎏ 매입",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211585"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32
     },
     "kosdaq": {
-      "value": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53
+      "value": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71
     },
     "nasdaq": {
       "value": 23587.96,
@@ -58,17 +58,17 @@
       "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1323.7,
-      "change": -2.21,
-      "change_pct": -0.17
+      "value": 1326.89,
+      "change": 0.98,
+      "change_pct": 0.07
     }
   },
   "gold": {
-    "price_usd": 3743.7,
-    "price_krw": 4955535,
+    "price_usd": 3714.2,
+    "price_krw": 4928334,
     "change": 0.0,
     "change_pct": 0.0
   },
-  "updated": "2026-12-13 18:01",
+  "updated": "2026-12-14 18:26",
   "error": null
 }
