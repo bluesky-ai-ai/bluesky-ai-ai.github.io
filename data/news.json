@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "엘리베이터 타고 현관 앞까지…GS건설·한진, 로봇택배 협약",
-      "url": "https://n.news.naver.com/mnews/article/011/0004692662"
+      "title": "경기 둔화 신호인가…장단기 금리 역전",
+      "url": "https://n.news.naver.com/mnews/article/011/0004693144"
     },
     {
-      "title": "삼성전자 반도체 부문, 스마트글래스 ‘조건부 반입 허용’",
-      "url": "https://n.news.naver.com/mnews/article/056/0012312599"
+      "title": "공정위, 황산 계약 '부당 갱신 거절' 신고에 고려아연 현장조사",
+      "url": "https://n.news.naver.com/mnews/article/018/0006425692"
     },
     {
-      "title": "코스피, 외국인 1조원 가까운 순매도에도 저가매수세에 5130선 회복…코스닥 3%대 급등 [투자360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002736806"
+      "title": "‘나 혼자 산다’ 38%가 6070, 고령화에 60대 1인 가구도 청년 1인 가구보다 많아져",
+      "url": "https://n.news.naver.com/mnews/article/023/0004015449"
     },
     {
-      "title": "보험 상품설명서, 첫 장만 봐도 '보험료·보장' 한눈에",
-      "url": "https://n.news.naver.com/mnews/article/214/0001541970"
+      "title": "호남 반도체 국가산단 438만평으로 확대…정부, 예타 면제 추진 [부동산360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002737281"
     },
     {
-      "title": "다시 추진되는 인뱅·저축銀 공동대출…업계 셈법은 제각각",
-      "url": "https://n.news.naver.com/mnews/article/014/0005618367"
+      "title": "韓 자동차 부품도 ‘유럽산’ 인정…EU 산업가속화법 상임위 통과",
+      "url": "https://n.news.naver.com/mnews/article/011/0004693171"
     },
     {
-      "title": "경제계, 정년 연장안 반대 공동성명 \"청년 신규 채용 문 닫힐 것\"",
-      "url": "https://n.news.naver.com/mnews/article/469/0000971331"
+      "title": "내년 서울 단독주택 공시가격 5.45% 상승",
+      "url": "https://n.news.naver.com/mnews/article/052/0002446941"
+    },
+    {
+      "title": "“김기문 회장, 선거 불개입 선언하라”…중기중앙회장 출마예정자들 공동성명[중기+]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002737241"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001541952"
+      "url": "https://n.news.naver.com/mnews/article/422/0000936303"
     },
     {
-      "title": "900개 넘던 매장 70% 이상 사라졌다…저가 커피에 밀린 토종 브랜드",
-      "url": "https://n.news.naver.com/mnews/article/277/0005856171"
+      "title": "수입 전기차 구매자 10명 중 8명 \"다음 차도 전기차\"…충성도 높아져",
+      "url": "https://n.news.naver.com/mnews/article/277/0005856316"
     },
     {
-      "title": "수출입은행, 딥엑스에 200억원 직접투자…“피지컬 AI로 보폭 넓힌다”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002736812"
-    },
-    {
-      "title": "한국은행, 13년 만에 실물 金 350㎏ 매입",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211585"
+      "title": "“퇴직연금 죽어도 깨기 싫었는데”…6만7000명 ‘최후의 보루’ 손댔다",
+      "url": "https://n.news.naver.com/mnews/article/009/0005778334"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5131.24,
-      "change": 66.92,
-      "change_pct": 1.32
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 734.17,
-      "change": 26.29,
-      "change_pct": 3.71
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 23587.96,
-      "change": 253.62,
-      "change_pct": 1.09
+      "value": 23337.32,
+      "change": 28.57,
+      "change_pct": 0.12
     },
     "usdkrw": {
-      "value": 1326.89,
-      "change": 0.98,
-      "change_pct": 0.07
+      "value": 1339.84,
+      "change": 16.52,
+      "change_pct": 1.25
     }
   },
   "gold": {
-    "price_usd": 3714.2,
-    "price_krw": 4928334,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3715.1,
+    "price_krw": 4977639,
+    "change": 25.5,
+    "change_pct": 0.69
   },
-  "updated": "2026-12-14 18:26",
+  "updated": "2026-12-16 00:20",
   "error": null
 }
