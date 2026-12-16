@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "경기 둔화 신호인가…장단기 금리 역전",
-      "url": "https://n.news.naver.com/mnews/article/011/0004693144"
+      "title": "20억 아파트 10년뒤 37억에 팔면…서울 세금, 런던보다 많고 도쿄보다 적다",
+      "url": "https://n.news.naver.com/mnews/article/020/0003770207"
     },
     {
-      "title": "공정위, 황산 계약 '부당 갱신 거절' 신고에 고려아연 현장조사",
-      "url": "https://n.news.naver.com/mnews/article/018/0006425692"
+      "title": "저축은행 서민·소상공인 대출 여력 키운다…차주 한도 25% 상향",
+      "url": "https://n.news.naver.com/mnews/article/629/0000562134"
     },
     {
-      "title": "‘나 혼자 산다’ 38%가 6070, 고령화에 60대 1인 가구도 청년 1인 가구보다 많아져",
-      "url": "https://n.news.naver.com/mnews/article/023/0004015449"
+      "title": "삼성전자 DX부문 전 임원 연봉 동결…흑자 전환 총력",
+      "url": "https://n.news.naver.com/mnews/article/119/0003167100"
     },
     {
-      "title": "호남 반도체 국가산단 438만평으로 확대…정부, 예타 면제 추진 [부동산360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002737281"
+      "title": "美 추가 긴축 우려에…비트코인 4.5만달러 하회[코인 모닝콜]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426082"
     },
     {
-      "title": "韓 자동차 부품도 ‘유럽산’ 인정…EU 산업가속화법 상임위 통과",
-      "url": "https://n.news.naver.com/mnews/article/011/0004693171"
+      "title": "신현송, 한은 지방 이전 반대 표명…\"대외신인도 훼손 우려\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009348927"
     },
     {
-      "title": "내년 서울 단독주택 공시가격 5.45% 상승",
-      "url": "https://n.news.naver.com/mnews/article/052/0002446941"
+      "title": "11월 취업자 수 9.4만명 증가…청년 취업자 49개월 연속 감소",
+      "url": "https://n.news.naver.com/mnews/article/081/0003709287"
     },
     {
-      "title": "“김기문 회장, 선거 불개입 선언하라”…중기중앙회장 출마예정자들 공동성명[중기+]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002737241"
+      "title": "코레일·철도공단, 폐철도부지 함께 개발한다",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053582"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000936303"
+      "title": "재정사업 평가 따라 예산 감액 차등화…AI·복지사업 심화평가",
+      "url": "https://n.news.naver.com/mnews/article/001/0016503295"
     },
     {
-      "title": "수입 전기차 구매자 10명 중 8명 \"다음 차도 전기차\"…충성도 높아져",
-      "url": "https://n.news.naver.com/mnews/article/277/0005856316"
+      "title": "부실징후 기업 300개 넘어…경영정상화 낮은 ‘D등급’ 59% 급증",
+      "url": "https://n.news.naver.com/mnews/article/032/0003489436"
     },
     {
-      "title": "“퇴직연금 죽어도 깨기 싫었는데”…6만7000명 ‘최후의 보루’ 손댔다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005778334"
+      "title": "LH 노조 500명 총궐기…“정부 외면시 총파업”",
+      "url": "https://n.news.naver.com/mnews/article/009/0005778701"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5039.69,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
+      "value": 732.52,
+      "change": 0.0,
+      "change_pct": 0.0
+    },
+    "nasdaq": {
       "value": NaN,
       "change": NaN,
       "change_pct": NaN
     },
-    "nasdaq": {
-      "value": 23337.32,
-      "change": 28.57,
-      "change_pct": 0.12
-    },
     "usdkrw": {
-      "value": 1339.84,
-      "change": 16.52,
-      "change_pct": 1.25
+      "value": 1358.78,
+      "change": 35.54,
+      "change_pct": 2.69
     }
   },
   "gold": {
-    "price_usd": 3715.1,
-    "price_krw": 4977639,
-    "change": 25.5,
-    "change_pct": 0.69
+    "price_usd": 3680.6,
+    "price_krw": 5001125,
+    "change": -57.5,
+    "change_pct": -1.54
   },
-  "updated": "2026-12-16 00:20",
+  "updated": "2026-12-16 18:28",
   "error": null
 }
