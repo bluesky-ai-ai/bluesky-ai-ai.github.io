@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "20억 아파트 10년뒤 37억에 팔면…서울 세금, 런던보다 많고 도쿄보다 적다",
-      "url": "https://n.news.naver.com/mnews/article/020/0003770207"
+      "title": "국토부 \"테슬라 FSD, 국내 도로서 안전성 검증 후 허용\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014388166"
     },
     {
-      "title": "저축은행 서민·소상공인 대출 여력 키운다…차주 한도 25% 상향",
-      "url": "https://n.news.naver.com/mnews/article/629/0000562134"
+      "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.48%↑",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549847"
     },
     {
-      "title": "삼성전자 DX부문 전 임원 연봉 동결…흑자 전환 총력",
-      "url": "https://n.news.naver.com/mnews/article/119/0003167100"
+      "title": "항공기 2대로 시작해 4억명 태웠다… 10장면으로 간추린 아시아나항공 38년史",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212141"
     },
     {
-      "title": "美 추가 긴축 우려에…비트코인 4.5만달러 하회[코인 모닝콜]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006426082"
+      "title": "美서 터진 '뜻밖의 호재'에 반등…다시 뛰는 삼전닉스",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276528"
     },
     {
-      "title": "신현송, 한은 지방 이전 반대 표명…\"대외신인도 훼손 우려\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009348927"
+      "title": "총재도 몰랐던 지방 이전…“몸에서 심장 분리하듯 韓경제 충격”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004693604"
     },
     {
-      "title": "11월 취업자 수 9.4만명 증가…청년 취업자 49개월 연속 감소",
-      "url": "https://n.news.naver.com/mnews/article/081/0003709287"
+      "title": "JW홀딩스, AI 합성로봇 국내 독점 판매…신약 넘어 배터리 소재로 사업 확대",
+      "url": "https://n.news.naver.com/mnews/article/011/0004693365"
     },
     {
-      "title": "코레일·철도공단, 폐철도부지 함께 개발한다",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053582"
+      "title": "구본규, AI 혁신에 통 큰 보상…LS전선 포상금 3배 확대",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426750"
     },
     {
-      "title": "재정사업 평가 따라 예산 감액 차등화…AI·복지사업 심화평가",
-      "url": "https://n.news.naver.com/mnews/article/001/0016503295"
+      "title": "수출·투자 호황 속 민간소비 주춤…정부 “소비 회복, 내년 초 시차 두고 온다”",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857686"
     },
     {
-      "title": "부실징후 기업 300개 넘어…경영정상화 낮은 ‘D등급’ 59% 급증",
-      "url": "https://n.news.naver.com/mnews/article/032/0003489436"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000937111"
     },
     {
-      "title": "LH 노조 500명 총궐기…“정부 외면시 총파업”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005778701"
+      "title": "부품 떨어뜨리자 스스로 수습…현대차 '아틀라스' 더 똑똑해졌다",
+      "url": "https://n.news.naver.com/mnews/article/421/0009349960"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5039.69,
+      "value": 5122.39,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 732.52,
+      "value": 736.98,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 23448.5,
+      "change": 342.07,
+      "change_pct": 1.48
     },
     "usdkrw": {
-      "value": 1358.78,
-      "change": 35.54,
-      "change_pct": 2.69
+      "value": 1352.78,
+      "change": 11.89,
+      "change_pct": 0.89
     }
   },
   "gold": {
-    "price_usd": 3680.6,
-    "price_krw": 5001125,
-    "change": -57.5,
-    "change_pct": -1.54
+    "price_usd": 3690.0,
+    "price_krw": 4991758,
+    "change": -48.1,
+    "change_pct": -1.29
   },
-  "updated": "2026-12-16 18:28",
+  "updated": "2026-12-17 10:44",
   "error": null
 }
