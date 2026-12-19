@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "한은 팀·부장도 지방 이전 반발… “정부가 금리도 마음대로 할 수 있어”",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016152"
+      "title": "中企 대출 연체율 4년 새 3.5배…은행 건전성 '비상'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276791"
     },
     {
-      "title": "HMM, 첫 공정거래 자율준수 평가 'AA'",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621481"
-    },
-    {
-      "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
-      "url": "https://n.news.naver.com/mnews/article/001/0016506642"
+      "title": "새해 대출 문턱 낮아질 듯…가계대출 한도 '리셋' 거론",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621732"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002448935"
+      "url": "https://n.news.naver.com/mnews/article/214/0001543209"
     },
     {
-      "title": "강남구, '재초환' 개선안 국토부 건의한다…현장 의견 수렴",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427446"
+      "title": "\"환불 불가·딸기값 오르면 추가금\"…크리스마스 케이크 사전예약 조건 논란[이슈N]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014393590"
     },
     {
-      "title": "농기계 1위 대동, 회생절차 개시 신청…563억원 유상증자 철회",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427634"
+      "title": "재건축 공식 '더 많이' 대신 '더 고급'…공급 위축 우려[재초환 부과 초읽기③]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014394333"
     },
     {
-      "title": "작년 韓 일반정부 부채 1427조원…GDP 대비 53.3%",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457213"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/057/0001983416"
     },
     {
-      "title": "정부 “투자금 10조원 추가 송금”… 첫 삽 뜨기도 전 사업비 45% 투입 논란",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016316"
+      "title": "월세 100만원 시대…주거비 4.9% 뛸 때 소득 0.8% '찔끔', 닫히는 지갑",
+      "url": "https://n.news.naver.com/mnews/article/421/0009354623"
     },
     {
-      "title": "현대차그룹, 새만금 AIDC에 10조",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367500"
+      "title": "\"왜 저런 땅을\" 손가락질 받았는데…35년 만에 '5억→130억원' 반전",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276817"
     },
     {
-      "title": "‘0’ 하나 잘못 썼다가…6억 김포 아파트 ‘41억’에 낙찰",
-      "url": "https://n.news.naver.com/mnews/article/016/0002738941"
+      "title": "이번주 전국 주유소 기름값 하락…국제유가는 반등",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427881"
+    },
+    {
+      "title": "4억 쓰려다 41억?...'0' 하나 잘못 썼다가 대참사",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550348"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 746.92,
+      "change": 3.46,
+      "change_pct": 0.47
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1338.8,
-      "change": -14.4,
-      "change_pct": -1.06
+      "value": 1347.0,
+      "change": 8.2,
+      "change_pct": 0.61
     }
   },
   "gold": {
-    "price_usd": 3675.1,
-    "price_krw": 4920224,
-    "change": -59.5,
-    "change_pct": -1.59
+    "price_usd": 3677.9,
+    "price_krw": 4954131,
+    "change": -56.7,
+    "change_pct": -1.52
   },
-  "updated": "2026-12-19 09:14",
+  "updated": "2026-12-20 08:48",
   "error": null
 }
