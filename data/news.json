@@ -1,74 +1,74 @@
 {
   "news": [
     {
+      "title": "한은 팀·부장도 지방 이전 반발… “정부가 금리도 마음대로 할 수 있어”",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016152"
+    },
+    {
+      "title": "HMM, 첫 공정거래 자율준수 평가 'AA'",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621481"
+    },
+    {
+      "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
+      "url": "https://n.news.naver.com/mnews/article/001/0016506642"
+    },
+    {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001542817"
+      "url": "https://n.news.naver.com/mnews/article/052/0002448935"
     },
     {
-      "title": "열성팬 일본 몰려가… 색동 날개의 마지막 비행",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016052"
+      "title": "강남구, '재초환' 개선안 국토부 건의한다…현장 의견 수렴",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427446"
     },
     {
-      "title": "SK이노, 비톨과 인천석화 공동경영…\"장기적 사업 협력\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005456922"
+      "title": "농기계 1위 대동, 회생절차 개시 신청…563억원 유상증자 철회",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427634"
     },
     {
-      "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
-      "url": "https://n.news.naver.com/mnews/article/056/0012315397"
+      "title": "작년 韓 일반정부 부채 1427조원…GDP 대비 53.3%",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457213"
     },
     {
-      "title": "韓총리 \"북극항로, 지역균형발전·남부 해양수도권 핵심 전략\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016505850"
+      "title": "정부 “투자금 10조원 추가 송금”… 첫 삽 뜨기도 전 사업비 45% 투입 논란",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016316"
     },
     {
-      "title": "한미약품 새 대표에 최인영…28년 '한미맨' 신약통(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016505930"
+      "title": "현대차그룹, 새만금 AIDC에 10조",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367500"
     },
     {
-      "title": "“한은 옮기는데 1조”…선진국엔 없는 이전 강행, 실익은 [Pick코노미]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004694138"
-    },
-    {
-      "title": "수도권 8.2억 아파트 가진 노부부, 집 세 놓고 지방 가면 월 463만원 수령",
-      "url": "https://n.news.naver.com/mnews/article/586/0000144579"
-    },
-    {
-      "title": "원전공론화위 \"2040년 원전 비중 30~50% 유지\" 권고",
-      "url": "https://n.news.naver.com/mnews/article/422/0000937190"
-    },
-    {
-      "title": "아시아나 품은 '통합 대한항공' … 매출 23조·항공기 230대 '메가 캐리어' 탄생",
-      "url": "https://n.news.naver.com/mnews/article/660/0000123819"
+      "title": "‘0’ 하나 잘못 썼다가…6억 김포 아파트 ‘41억’에 낙찰",
+      "url": "https://n.news.naver.com/mnews/article/016/0002738941"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5145.85,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 745.61,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1335.58,
-      "change": -17.62,
-      "change_pct": -1.3
+      "value": 1338.8,
+      "change": -14.4,
+      "change_pct": -1.06
     }
   },
   "gold": {
-    "price_usd": 3711.4,
-    "price_krw": 4956871,
-    "change": 72.6,
-    "change_pct": 2.0
+    "price_usd": 3675.1,
+    "price_krw": 4920224,
+    "change": -59.5,
+    "change_pct": -1.59
   },
-  "updated": "2026-12-18 09:21",
+  "updated": "2026-12-19 09:14",
   "error": null
 }
