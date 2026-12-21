@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "中企 대출 연체율 4년 새 3.5배…은행 건전성 '비상'",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276791"
+      "title": "텐센트가 YG 주식 전량 팔았다는데…증권가 '반전 분석'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367860"
     },
     {
-      "title": "새해 대출 문턱 낮아질 듯…가계대출 한도 '리셋' 거론",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621732"
+      "title": "“입주 후 출산 땐 최장 20년 거주”…미리내집 823가구 내년 1월 4~6일 청약",
+      "url": "https://n.news.naver.com/mnews/article/009/0005780459"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001543209"
+      "title": "공공기관 통폐합 협조하면 인건비 최대 5.5% 인상…노조 반발 달랠 당근책",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168530"
     },
     {
-      "title": "\"환불 불가·딸기값 오르면 추가금\"…크리스마스 케이크 사전예약 조건 논란[이슈N]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393590"
+      "title": "스타벅스, 전국 지역아동 초청해 '반짝반짝 키즈 클래스' 진행",
+      "url": "https://n.news.naver.com/mnews/article/421/0009355635"
     },
     {
-      "title": "재건축 공식 '더 많이' 대신 '더 고급'…공급 위축 우려[재초환 부과 초읽기③]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014394333"
+      "title": "현물가와 따로 가는 D램 시장…내년 '1兆달러 시대' 열린다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621744"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/057/0001983416"
+      "title": "\"1억 넣었는데 3700만원 남았다\"…비트코인 20만달러 외치던 월가마저 돌아섰다 [머니 시그널]",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621810"
     },
     {
-      "title": "월세 100만원 시대…주거비 4.9% 뛸 때 소득 0.8% '찔끔', 닫히는 지갑",
-      "url": "https://n.news.naver.com/mnews/article/421/0009354623"
+      "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002739487"
     },
     {
-      "title": "\"왜 저런 땅을\" 손가락질 받았는데…35년 만에 '5억→130억원' 반전",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276817"
+      "title": "한수원, 직원 정보 일부 유출…\"원전 제어망은 해킹 불가\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016510135"
     },
     {
-      "title": "이번주 전국 주유소 기름값 하락…국제유가는 반등",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427881"
+      "title": "기둥 숨긴 문 여니 라운지로 변신…제네시스 GV90 네오룬 타보니",
+      "url": "https://n.news.naver.com/mnews/article/082/0001412646"
     },
     {
-      "title": "4억 쓰려다 41억?...'0' 하나 잘못 썼다가 대참사",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550348"
+      "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
+      "url": "https://n.news.naver.com/mnews/article/138/0002252716"
     }
   ],
   "stocks": {
     "kospi": {
       "value": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
       "value": 746.92,
-      "change": 3.46,
-      "change_pct": 0.47
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1347.0,
-      "change": 8.2,
-      "change_pct": 0.61
+      "value": 1342.63,
+      "change": 3.83,
+      "change_pct": 0.29
     }
   },
   "gold": {
-    "price_usd": 3677.9,
-    "price_krw": 4954131,
-    "change": -56.7,
-    "change_pct": -1.52
+    "price_usd": 3690.4,
+    "price_krw": 4954841,
+    "change": 12.5,
+    "change_pct": 0.34
   },
-  "updated": "2026-12-20 08:48",
+  "updated": "2026-12-21 09:19",
   "error": null
 }
