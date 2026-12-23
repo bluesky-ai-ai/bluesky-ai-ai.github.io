@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "신라免, 창이공항 22개 매장 2030년 3월까지 운영…사업권 연장",
-      "url": "https://n.news.naver.com/mnews/article/001/0016513212"
+      "title": "1세대 실손, 5세대로 전환하면 3년간 보험료 절반 할인",
+      "url": "https://n.news.naver.com/mnews/article/079/0004222836"
     },
     {
-      "title": "GS건설·포스코이앤씨, 5719억원 규모 필리핀 호반도로 건설공사 수주",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213181"
+      "title": "SK이노·SKIET 양사 합병승인…배터리 사업 시너지 속도",
+      "url": "https://n.news.naver.com/mnews/article/018/0006429540"
     },
     {
-      "title": "\"LG디스플레이, 메모리 가격 상승에 OLED 성장 둔화…길게 봐야할 때\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005622740"
+      "title": "월 소득 1026만 원 맞벌이 신혼부부도 공공임대 입주…중산층까지 문턱 낮춘다",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695377"
     },
     {
-      "title": "내년 물가 전망 2.2%→2.4%... “석유 최고가격제 종료할 것”[2027 경제정책]",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213224"
+      "title": "경부선 구포~가야차량기지 8.9㎞ 지하화, 국가계획 반영",
+      "url": "https://n.news.naver.com/mnews/article/003/0014401366"
     },
     {
-      "title": "서울역~금천구청·서빙고~도봉산 철도 지하화…전국 53.6조 규모",
-      "url": "https://n.news.naver.com/mnews/article/018/0006429192"
+      "title": "LG디스플레이, CES서 밝기 140% 높인 97인치 TV패널 공개",
+      "url": "https://n.news.naver.com/mnews/article/001/0016513231"
     },
     {
-      "title": "삼성전자 “내년 TV·가전·스마트폰에 에이전틱 AI 전면 적용”",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016845"
+      "title": "[단독] 하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017031"
     },
     {
-      "title": "불법사금융 등 민생침해범죄 잡는다…공정위·금융위·국세청·금감원 공조",
-      "url": "https://n.news.naver.com/mnews/article/008/0005458712"
+      "title": "\"로또 1등 당첨 들킬까 걱정했는데\"…이젠 농협 안 가도 된다",
+      "url": "https://n.news.naver.com/mnews/article/088/0001047404"
     },
     {
-      "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…'산타 랠리' 기대(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016512803"
+      "title": "BBQ, 광운대와 AI·로봇 산학협력…외식산업 혁신·인재 양성 추진",
+      "url": "https://n.news.naver.com/mnews/article/030/0003500029"
     },
     {
-      "title": "화장품 넘어 미용 의료기기로…에이피알, CES서 해외 판로 모색",
-      "url": "https://n.news.naver.com/mnews/article/003/0014398578"
+      "title": "반도체지수, 美 수출통제법 통과에 4.6% 급락 [데일리국제금융]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695696"
     },
     {
-      "title": "허리 펴고 짐 싣는 전기 화물차…기아, PV5 하이루프 출시",
-      "url": "https://n.news.naver.com/mnews/article/079/0004222679"
+      "title": "뉴욕 악재 딛고 반등한 코스피 5200선 탈환…‘삼전닉스’ 강세",
+      "url": "https://n.news.naver.com/mnews/article/029/0003065939"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5204.15,
-      "change": -86.19,
-      "change_pct": -1.63
+      "value": 5283.89,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 749.15,
-      "change": -10.04,
-      "change_pct": -1.32
+      "value": 743.79,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25017.28,
-      "change": 129.1,
-      "change_pct": 0.52
+      "value": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08
     },
     "usdkrw": {
-      "value": 1337.85,
-      "change": -4.55,
-      "change_pct": -0.34
+      "value": 1335.08,
+      "change": 3.57,
+      "change_pct": 0.27
     }
   },
   "gold": {
-    "price_usd": 3633.0,
-    "price_krw": 4860409,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3619.2,
+    "price_krw": 4831921,
+    "change": -16.7,
+    "change_pct": -0.46
   },
-  "updated": "2026-12-22 11:36",
+  "updated": "2026-12-23 10:12",
   "error": null
 }
