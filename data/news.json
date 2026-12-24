@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "1세대 실손, 5세대로 전환하면 3년간 보험료 절반 할인",
-      "url": "https://n.news.naver.com/mnews/article/079/0004222836"
+      "title": "한진, 사내 AI 해커톤 '커넥톤' 개최…현업 주도 물류 혁신 추진",
+      "url": "https://n.news.naver.com/mnews/article/030/0003500099"
     },
     {
-      "title": "SK이노·SKIET 양사 합병승인…배터리 사업 시너지 속도",
-      "url": "https://n.news.naver.com/mnews/article/018/0006429540"
+      "title": "서울 주택가서 대마 재배·흡연한 30대 남녀 구속송치",
+      "url": "https://n.news.naver.com/mnews/article/025/0003574905"
     },
     {
-      "title": "월 소득 1026만 원 맞벌이 신혼부부도 공공임대 입주…중산층까지 문턱 낮춘다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695377"
+      "title": "[속보] 강태영 NH농협은행장 1년 연임",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369317"
     },
     {
-      "title": "경부선 구포~가야차량기지 8.9㎞ 지하화, 국가계획 반영",
-      "url": "https://n.news.naver.com/mnews/article/003/0014401366"
+      "title": "트리니티항공, 인천~시드니 취항 4주년…누적 탑승객 45만명 돌파",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741266"
     },
     {
-      "title": "LG디스플레이, CES서 밝기 140% 높인 97인치 TV패널 공개",
-      "url": "https://n.news.naver.com/mnews/article/001/0016513231"
+      "title": "성탄절에 비트코인 옵션 15조원 만기…연말 변동성 경보",
+      "url": "https://n.news.naver.com/mnews/article/030/0003500212"
     },
     {
-      "title": "[단독] 하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017031"
+      "title": "미·중 무역 휴전에 엔비디아 4% 급등… 뉴욕 증시 다우지수 5만선 탈환",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017307"
     },
     {
-      "title": "\"로또 1등 당첨 들킬까 걱정했는데\"…이젠 농협 안 가도 된다",
-      "url": "https://n.news.naver.com/mnews/article/088/0001047404"
+      "title": "농협금융 차기 회장에 이세훈 금감원 수석부원장",
+      "url": "https://n.news.naver.com/mnews/article/422/0000939207"
     },
     {
-      "title": "BBQ, 광운대와 AI·로봇 산학협력…외식산업 혁신·인재 양성 추진",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500029"
+      "title": "현대차그룹, 아틀라스·모셔널 로보택시 티저 영상…CES 2027 시동",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086421"
     },
     {
-      "title": "반도체지수, 美 수출통제법 통과에 4.6% 급락 [데일리국제금융]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695696"
+      "title": "한은 노조, 세종 이전 포함 반발…'정부와 전면전' 선포",
+      "url": "https://n.news.naver.com/mnews/article/030/0003500119"
     },
     {
-      "title": "뉴욕 악재 딛고 반등한 코스피 5200선 탈환…‘삼전닉스’ 강세",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065939"
+      "title": "롯데웰푸드, '노사공동협의체' 출범…근무환경 개선·상생 강화",
+      "url": "https://n.news.naver.com/mnews/article/079/0004223547"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5283.89,
+      "value": 5248.27,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 743.79,
+      "value": 741.21,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24745.98,
-      "change": -271.3,
-      "change_pct": -1.08
+      "value": 25028.96,
+      "change": 282.98,
+      "change_pct": 1.14
     },
     "usdkrw": {
-      "value": 1335.08,
-      "change": 3.57,
-      "change_pct": 0.27
+      "value": 1336.19,
+      "change": -0.14,
+      "change_pct": -0.01
     }
   },
   "gold": {
-    "price_usd": 3619.2,
-    "price_krw": 4831921,
-    "change": -16.7,
-    "change_pct": -0.46
+    "price_usd": 3629.6,
+    "price_krw": 4849835,
+    "change": 22.3,
+    "change_pct": 0.62
   },
-  "updated": "2026-12-23 10:12",
+  "updated": "2026-12-24 10:17",
   "error": null
 }
