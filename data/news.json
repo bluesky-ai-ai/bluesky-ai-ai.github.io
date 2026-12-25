@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한진, 사내 AI 해커톤 '커넥톤' 개최…현업 주도 물류 혁신 추진",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500099"
+      "title": "한은 노조, 국회 국정조사 요구…\"이전 추진 과정 공개해야\"",
+      "url": "https://n.news.naver.com/mnews/article/277/0005860812"
     },
     {
-      "title": "서울 주택가서 대마 재배·흡연한 30대 남녀 구속송치",
-      "url": "https://n.news.naver.com/mnews/article/025/0003574905"
+      "title": "빚은 제자리, 연체율은 역대 최고… 벼랑 끝 자영업자",
+      "url": "https://n.news.naver.com/mnews/article/005/0001893371"
     },
     {
-      "title": "[속보] 강태영 NH농협은행장 1년 연임",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369317"
+      "title": "SK, 연말 이웃사랑 성금 400억원 기부",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782365"
     },
     {
-      "title": "트리니티항공, 인천~시드니 취항 4주년…누적 탑승객 45만명 돌파",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741266"
+      "title": "KB증권, 핵심사업 강화·성장동력 확보차 조직개편 단행",
+      "url": "https://n.news.naver.com/mnews/article/018/0006430785"
     },
     {
-      "title": "성탄절에 비트코인 옵션 15조원 만기…연말 변동성 경보",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500212"
+      "title": "NH금융 차기 회장에...이세훈 금감원 수석부원장",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696105"
     },
     {
-      "title": "미·중 무역 휴전에 엔비디아 4% 급등… 뉴욕 증시 다우지수 5만선 탈환",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017307"
+      "title": "농협생명 대표에 백남성…강태영 은행장 연임·손보 대표는 김철회",
+      "url": "https://n.news.naver.com/mnews/article/022/0004185606"
     },
     {
-      "title": "농협금융 차기 회장에 이세훈 금감원 수석부원장",
-      "url": "https://n.news.naver.com/mnews/article/422/0000939207"
+      "title": "서울 경제수도 명분 산은 잔류… \"지방 주도\" 말뿐",
+      "url": "https://n.news.naver.com/mnews/article/082/0001413449"
     },
     {
-      "title": "현대차그룹, 아틀라스·모셔널 로보택시 티저 영상…CES 2027 시동",
-      "url": "https://n.news.naver.com/mnews/article/031/0001086421"
+      "title": "“크리스마스 케이크 없어서 못 판다”…프랜차이즈 사전예약 흥행",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782289"
     },
     {
-      "title": "한은 노조, 세종 이전 포함 반발…'정부와 전면전' 선포",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500119"
+      "title": "'밤 10시 전 직원 출근 지시' 이해욱 DL그룹 회장, 25일 만에 사과",
+      "url": "https://n.news.naver.com/mnews/article/469/0000973534"
     },
     {
-      "title": "롯데웰푸드, '노사공동협의체' 출범…근무환경 개선·상생 강화",
-      "url": "https://n.news.naver.com/mnews/article/079/0004223547"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000939532"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5248.27,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 741.21,
+      "value": 740.53,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14
+      "value": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.19,
-      "change": -0.14,
-      "change_pct": -0.01
+      "value": 1332.99,
+      "change": -3.26,
+      "change_pct": -0.24
     }
   },
   "gold": {
-    "price_usd": 3629.6,
-    "price_krw": 4849835,
-    "change": 22.3,
-    "change_pct": 0.62
+    "price_usd": 3646.7,
+    "price_krw": 4861014,
+    "change": 28.1,
+    "change_pct": 0.78
   },
-  "updated": "2026-12-24 10:17",
+  "updated": "2026-12-25 10:11",
   "error": null
 }
