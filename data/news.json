@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "한은 노조, 국회 국정조사 요구…\"이전 추진 과정 공개해야\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005860812"
+      "title": "5대 은행장 인선 마무리…내년 경영 과제는",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696591"
     },
     {
-      "title": "빚은 제자리, 연체율은 역대 최고… 벼랑 끝 자영업자",
-      "url": "https://n.news.naver.com/mnews/article/005/0001893371"
+      "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출",
+      "url": "https://n.news.naver.com/mnews/article/025/0003575241"
     },
     {
-      "title": "SK, 연말 이웃사랑 성금 400억원 기부",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782365"
-    },
-    {
-      "title": "KB증권, 핵심사업 강화·성장동력 확보차 조직개편 단행",
-      "url": "https://n.news.naver.com/mnews/article/018/0006430785"
-    },
-    {
-      "title": "NH금융 차기 회장에...이세훈 금감원 수석부원장",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696105"
-    },
-    {
-      "title": "농협생명 대표에 백남성…강태영 은행장 연임·손보 대표는 김철회",
-      "url": "https://n.news.naver.com/mnews/article/022/0004185606"
-    },
-    {
-      "title": "서울 경제수도 명분 산은 잔류… \"지방 주도\" 말뿐",
-      "url": "https://n.news.naver.com/mnews/article/082/0001413449"
-    },
-    {
-      "title": "“크리스마스 케이크 없어서 못 판다”…프랜차이즈 사전예약 흥행",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782289"
-    },
-    {
-      "title": "'밤 10시 전 직원 출근 지시' 이해욱 DL그룹 회장, 25일 만에 사과",
-      "url": "https://n.news.naver.com/mnews/article/469/0000973534"
+      "title": "고점서 60% 폭락한 비트코인…엇갈린 ‘상어와 고래’, 매도가 매도 부르나",
+      "url": "https://n.news.naver.com/mnews/article/025/0003575206"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000939532"
+      "url": "https://n.news.naver.com/mnews/article/052/0002452012"
+    },
+    {
+      "title": "“노후, 지방 살며 월 463만원 받는다”…새해부터 주택연금 ‘확’ 바뀐다 [배짱 편한 은퇴]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782836"
+    },
+    {
+      "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
+      "url": "https://n.news.naver.com/mnews/article/030/0003500731"
+    },
+    {
+      "title": "현대차 전기차 브랜드 '아이오닉', 전략형 모델로 글로벌 시장 공략",
+      "url": "https://n.news.naver.com/mnews/article/469/0000973593"
+    },
+    {
+      "title": "주소 몰라도, 화장품 취향 몰라도 OK…올리브영 연말 선물 주문액 44% 늘어",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782676"
+    },
+    {
+      "title": "與, ‘한은 세종 이전’ 법개정 착수… “정부안 사수”",
+      "url": "https://n.news.naver.com/mnews/article/005/0001893351"
+    },
+    {
+      "title": "100주 내다봤던 서울 집값…95주 만에 꺾인 이유는['26 격랑]",
+      "url": "https://n.news.naver.com/mnews/article/629/0000565319"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44
     },
     "kosdaq": {
-      "value": 740.53,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 737.23,
+      "change": -3.3,
+      "change_pct": -0.45
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.99,
-      "change": -3.26,
-      "change_pct": -0.24
+      "value": 1336.25,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4861014,
+    "price_krw": 4872902,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-25 10:11",
+  "updated": "2026-12-26 10:00",
   "error": null
 }
