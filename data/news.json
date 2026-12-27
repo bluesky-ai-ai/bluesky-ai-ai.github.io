@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "5대 은행장 인선 마무리…내년 경영 과제는",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696591"
+      "title": "내년 D램 매출 1조 달러 돌파 전망…HBM4E 조기 양산으로 삼성·SK 경쟁 본격화",
+      "url": "https://n.news.naver.com/mnews/article/030/0003500908"
     },
     {
-      "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575241"
+      "title": "\"근처 CU에 머랭롤 있어?\"…챗GPT로 재고 찾는다",
+      "url": "https://n.news.naver.com/mnews/article/092/0002450986"
     },
     {
-      "title": "고점서 60% 폭락한 비트코인…엇갈린 ‘상어와 고래’, 매도가 매도 부르나",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575206"
+      "title": "\"소포장 대폭 강화\" 롯데백화점, 설 선물세트 사전 예약",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407759"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002452012"
+      "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696705"
     },
     {
-      "title": "“노후, 지방 살며 월 463만원 받는다”…새해부터 주택연금 ‘확’ 바뀐다 [배짱 편한 은퇴]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782836"
+      "title": "“몰래 대출 2억 레버리지 투자했다가” 다 잃고 이혼 위기…광풍 지나고 남은 건",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741834"
     },
     {
-      "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500731"
+      "title": "다시 꿈틀대는 '빚투'",
+      "url": "https://n.news.naver.com/mnews/article/050/0000114944"
     },
     {
-      "title": "현대차 전기차 브랜드 '아이오닉', 전략형 모델로 글로벌 시장 공략",
-      "url": "https://n.news.naver.com/mnews/article/469/0000973593"
+      "title": "비트코인 15만달러 전망 빗나갔다…월가가 보는 내년은[도예리의 디지털자산 노트]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696651"
     },
     {
-      "title": "주소 몰라도, 화장품 취향 몰라도 OK…올리브영 연말 선물 주문액 44% 늘어",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782676"
+      "title": "與의 역공, 한은에 십자포화…지방이전 공개토론 열릴까",
+      "url": "https://n.news.naver.com/mnews/article/079/0004224052"
     },
     {
-      "title": "與, ‘한은 세종 이전’ 법개정 착수… “정부안 사수”",
-      "url": "https://n.news.naver.com/mnews/article/005/0001893351"
+      "title": "주유소 기름값 32주 연속 하락…휘발유 7개월 새 201원 내려",
+      "url": "https://n.news.naver.com/mnews/article/021/0002842610"
     },
     {
-      "title": "100주 내다봤던 서울 집값…95주 만에 꺾인 이유는['26 격랑]",
-      "url": "https://n.news.naver.com/mnews/article/629/0000565319"
+      "title": "'일하는 AI' 뜬다…CES에 주목하는 증권가",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431003"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.25,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1332.78,
+      "change": -3.47,
+      "change_pct": -0.26
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4872902,
+    "price_krw": 4860248,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-26 10:00",
+  "updated": "2026-12-27 09:31",
   "error": null
 }
