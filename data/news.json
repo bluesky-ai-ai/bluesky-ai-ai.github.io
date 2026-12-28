@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "내년 D램 매출 1조 달러 돌파 전망…HBM4E 조기 양산으로 삼성·SK 경쟁 본격화",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500908"
+      "title": "CU, 일본 위스키 매출 20.1% 증가…'소가이니' 출시",
+      "url": "https://n.news.naver.com/mnews/article/421/0009367013"
     },
     {
-      "title": "\"근처 CU에 머랭롤 있어?\"…챗GPT로 재고 찾는다",
-      "url": "https://n.news.naver.com/mnews/article/092/0002450986"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551541"
     },
     {
-      "title": "\"소포장 대폭 강화\" 롯데백화점, 설 선물세트 사전 예약",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407759"
+      "title": "삼성전자 배당 받으려면 28일까지 사야…코스피 수급 시험대",
+      "url": "https://n.news.naver.com/mnews/article/025/0003575394"
     },
     {
-      "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696705"
+      "title": "기아, 내년 SDV·로봇 상용화 가시성 주목…'매수'-한화",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431412"
     },
     {
-      "title": "“몰래 대출 2억 레버리지 투자했다가” 다 잃고 이혼 위기…광풍 지나고 남은 건",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741834"
+      "title": "새해 첫 달부터 기업 경기 '먹구름'…1월 BSI 95.9 '부정 전환'",
+      "url": "https://n.news.naver.com/mnews/article/421/0009366888"
     },
     {
-      "title": "다시 꿈틀대는 '빚투'",
-      "url": "https://n.news.naver.com/mnews/article/050/0000114944"
+      "title": "토스, 임직원 4507명 개인정보 유출…美 보안업체 해킹 여파",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624964"
     },
     {
-      "title": "비트코인 15만달러 전망 빗나갔다…월가가 보는 내년은[도예리의 디지털자산 노트]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696651"
+      "title": "항해사에서 동원·한투 창업…김재철 일대기 학습만화로 나왔다",
+      "url": "https://n.news.naver.com/mnews/article/421/0009367027"
     },
     {
-      "title": "與의 역공, 한은에 십자포화…지방이전 공개토론 열릴까",
-      "url": "https://n.news.naver.com/mnews/article/079/0004224052"
+      "title": "반도체 호황에도 제조업은 한겨울…10곳 중 7곳 “내년 수비·비상 경영”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696903"
     },
     {
-      "title": "주유소 기름값 32주 연속 하락…휘발유 7개월 새 201원 내려",
-      "url": "https://n.news.naver.com/mnews/article/021/0002842610"
+      "title": "KB금융, 내년 생산적금융 17조2000억원 공급…첨단산업 투자 확대",
+      "url": "https://n.news.naver.com/mnews/article/016/0002742064"
     },
     {
-      "title": "'일하는 AI' 뜬다…CES에 주목하는 증권가",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431003"
+      "title": "연초부터 아파트 분양 쏟아진다…1월 1.6만가구 공급",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431425"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5246.43,
-      "change": 22.99,
-      "change_pct": 0.44
+      "value": 5188.66,
+      "change": -57.77,
+      "change_pct": -1.1
     },
     "kosdaq": {
-      "value": 737.23,
-      "change": -3.3,
-      "change_pct": -0.45
+      "value": 739.73,
+      "change": 2.5,
+      "change_pct": 0.34
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.78,
-      "change": -3.47,
-      "change_pct": -0.26
+      "value": 1334.44,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
-    "price_usd": 3646.7,
-    "price_krw": 4860248,
-    "change": 28.1,
-    "change_pct": 0.78
+    "price_usd": 3632.0,
+    "price_krw": 4846686,
+    "change": -14.7,
+    "change_pct": -0.4
   },
-  "updated": "2026-12-27 09:31",
+  "updated": "2026-12-28 09:51",
   "error": null
 }
