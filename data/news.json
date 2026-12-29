@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "CU, 일본 위스키 매출 20.1% 증가…'소가이니' 출시",
-      "url": "https://n.news.naver.com/mnews/article/421/0009367013"
+      "title": "무신사 스탠다드, 내년 출점 두 배로… 국내 16개·해외 23개",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214509"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551541"
+      "title": "손경식 경총 회장 \"반도체 호황 안주 안 돼…노동개혁·규제혁신 서둘러야\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432193"
     },
     {
-      "title": "삼성전자 배당 받으려면 28일까지 사야…코스피 수급 시험대",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575394"
+      "title": "배당락·美 쿠바 공습에도…코스피 장 초반 1%대 상승",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066737"
     },
     {
-      "title": "기아, 내년 SDV·로봇 상용화 가시성 주목…'매수'-한화",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431412"
+      "title": "가덕도신공항, 설계부터 AI 입힌다… 여객안내부터 경비로봇까지",
+      "url": "https://n.news.naver.com/mnews/article/277/0005861827"
     },
     {
-      "title": "새해 첫 달부터 기업 경기 '먹구름'…1월 BSI 95.9 '부정 전환'",
-      "url": "https://n.news.naver.com/mnews/article/421/0009366888"
+      "title": "‘붉은 양의 해’ 앞둔 양띠 주식부자 1위는?…네이버 이해진",
+      "url": "https://n.news.naver.com/mnews/article/056/0012321997"
     },
     {
-      "title": "토스, 임직원 4507명 개인정보 유출…美 보안업체 해킹 여파",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624964"
+      "title": "최태원 상의회장 \"수출 성과, 사람에 투자할 것…제도정비 필요\"[신년사]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016525384"
     },
     {
-      "title": "항해사에서 동원·한투 창업…김재철 일대기 학습만화로 나왔다",
-      "url": "https://n.news.naver.com/mnews/article/421/0009367027"
+      "title": "중기부, 내년 소상공인 정책금융 16.7조원…이차보전 2조원 신설",
+      "url": "https://n.news.naver.com/mnews/article/001/0016525360"
     },
     {
-      "title": "반도체 호황에도 제조업은 한겨울…10곳 중 7곳 “내년 수비·비상 경영”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696903"
+      "title": "법원, 고려아연 이사 6명 직무정지 가처분 기각…영풍·MBK “즉시 항고”",
+      "url": "https://n.news.naver.com/mnews/article/030/0003501546"
     },
     {
-      "title": "KB금융, 내년 생산적금융 17조2000억원 공급…첨단산업 투자 확대",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742064"
+      "title": "내일부터 금융권 해킹정보 실시간 공유…AI 사이버 위협 공동 대응",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432199"
     },
     {
-      "title": "연초부터 아파트 분양 쏟아진다…1월 1.6만가구 공급",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431425"
+      "title": "국토부 \"한국은행 이전, 대통령실 압력 행사설 사실 아냐\"",
+      "url": "https://n.news.naver.com/mnews/article/055/0001413615"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5188.66,
-      "change": -57.77,
-      "change_pct": -1.1
+      "value": 5218.98,
+      "change": 79.89,
+      "change_pct": 1.55
     },
     "kosdaq": {
-      "value": 739.73,
-      "change": 2.5,
-      "change_pct": 0.34
+      "value": 752.05,
+      "change": 14.35,
+      "change_pct": 1.95
     },
     "nasdaq": {
-      "value": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63
+      "value": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38
     },
     "usdkrw": {
-      "value": 1334.44,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1335.5,
+      "change": 2.25,
+      "change_pct": 0.17
     }
   },
   "gold": {
-    "price_usd": 3632.0,
-    "price_krw": 4846686,
-    "change": -14.7,
-    "change_pct": -0.4
+    "price_usd": 3621.2,
+    "price_krw": 4836112,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-28 09:51",
+  "updated": "2026-12-29 12:33",
   "error": null
 }
