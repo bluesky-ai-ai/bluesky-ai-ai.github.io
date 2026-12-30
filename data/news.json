@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "무신사 스탠다드, 내년 출점 두 배로… 국내 16개·해외 23개",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214509"
+      "title": "쇼핑은 '피클'이, 결제는 '은행 AI'가…빅테크·금융권 합종연횡 예고",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461810"
     },
     {
-      "title": "손경식 경총 회장 \"반도체 호황 안주 안 돼…노동개혁·규제혁신 서둘러야\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432193"
+      "title": "가맹점주 10% 뭉치면 본사와 단가 협의 가능",
+      "url": "https://n.news.naver.com/mnews/article/011/0004697565"
     },
     {
-      "title": "배당락·美 쿠바 공습에도…코스피 장 초반 1%대 상승",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066737"
+      "title": "주담대 변동금리로 아낀 이자 62만원, 6~9개월이면 다 사라진다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432495"
     },
     {
-      "title": "가덕도신공항, 설계부터 AI 입힌다… 여객안내부터 경비로봇까지",
-      "url": "https://n.news.naver.com/mnews/article/277/0005861827"
+      "title": "“올해 마지막 거래일인데”…삼전닉스 동반 약세에 코스피 장초반 5200선 반납",
+      "url": "https://n.news.naver.com/mnews/article/009/0005784542"
     },
     {
-      "title": "‘붉은 양의 해’ 앞둔 양띠 주식부자 1위는?…네이버 이해진",
-      "url": "https://n.news.naver.com/mnews/article/056/0012321997"
+      "title": "\"김민석, 민병덕, 한창민에게 후원해 달라\"…산은 노조, 지방 이전 막으려 당원 가입 촉구도",
+      "url": "https://n.news.naver.com/mnews/article/448/0000660410"
     },
     {
-      "title": "최태원 상의회장 \"수출 성과, 사람에 투자할 것…제도정비 필요\"[신년사]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016525384"
+      "title": "\"반값 한우부터 떡국 재료까지\"…롯데마트, 신년 첫 통큰데이 진행",
+      "url": "https://n.news.naver.com/mnews/article/421/0009371497"
     },
     {
-      "title": "중기부, 내년 소상공인 정책금융 16.7조원…이차보전 2조원 신설",
-      "url": "https://n.news.naver.com/mnews/article/001/0016525360"
+      "title": "부산 롯데백화점 4개점 새해 첫 정기세일, 1월2~17일",
+      "url": "https://n.news.naver.com/mnews/article/003/0014414180"
     },
     {
-      "title": "법원, 고려아연 이사 6명 직무정지 가처분 기각…영풍·MBK “즉시 항고”",
-      "url": "https://n.news.naver.com/mnews/article/030/0003501546"
+      "title": "NH-Amundi자산운용, 신용인 신임 대표이사 선임",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862388"
     },
     {
-      "title": "내일부터 금융권 해킹정보 실시간 공유…AI 사이버 위협 공동 대응",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432199"
+      "title": "비트코인 4만8000달러선 턱걸이… 주요 가상자산 일제히 하락",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214764"
     },
     {
-      "title": "국토부 \"한국은행 이전, 대통령실 압력 행사설 사실 아냐\"",
-      "url": "https://n.news.naver.com/mnews/article/055/0001413615"
+      "title": "LG전자, Z세대가 그린 미래…집안일은 AI에",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432643"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5218.98,
-      "change": 79.89,
-      "change_pct": 1.55
+      "value": 5154.36,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 752.05,
-      "change": 14.35,
-      "change_pct": 1.95
+      "value": 768.03,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38
+      "value": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61
     },
     "usdkrw": {
-      "value": 1335.5,
-      "change": 2.25,
-      "change_pct": 0.17
+      "value": 1336.18,
+      "change": -0.96,
+      "change_pct": -0.07
     }
   },
   "gold": {
-    "price_usd": 3621.2,
-    "price_krw": 4836112,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3559.9,
+    "price_krw": 4756667,
+    "change": -43.2,
+    "change_pct": -1.2
   },
-  "updated": "2026-12-29 12:33",
+  "updated": "2026-12-30 10:49",
   "error": null
 }
