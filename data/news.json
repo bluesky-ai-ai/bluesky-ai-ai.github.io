@@ -1,66 +1,66 @@
 {
   "news": [
     {
-      "title": "쇼핑은 '피클'이, 결제는 '은행 AI'가…빅테크·금융권 합종연횡 예고",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461810"
+      "title": "조현준 효성 회장 “2027년 AI 선도 원년”…새 인재상 ‘AI 에이스’ 제시",
+      "url": "https://n.news.naver.com/mnews/article/009/0005785144"
     },
     {
-      "title": "가맹점주 10% 뭉치면 본사와 단가 협의 가능",
-      "url": "https://n.news.naver.com/mnews/article/011/0004697565"
+      "title": "태릉CC 세계유산영향평가 완료…지구지정 내년 3월보다 앞당긴다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005626545"
     },
     {
-      "title": "주담대 변동금리로 아낀 이자 62만원, 6~9개월이면 다 사라진다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432495"
+      "title": "대구 올해 소비자물가 2.5% 상승…3년래 최고",
+      "url": "https://n.news.naver.com/mnews/article/421/0009374038"
     },
     {
-      "title": "“올해 마지막 거래일인데”…삼전닉스 동반 약세에 코스피 장초반 5200선 반납",
-      "url": "https://n.news.naver.com/mnews/article/009/0005784542"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012323420"
     },
     {
-      "title": "\"김민석, 민병덕, 한창민에게 후원해 달라\"…산은 노조, 지방 이전 막으려 당원 가입 촉구도",
-      "url": "https://n.news.naver.com/mnews/article/448/0000660410"
+      "title": "무신사, 일본 팝업에 23만명 방문… 내년 오프라인 사업 본격화",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214878"
     },
     {
-      "title": "\"반값 한우부터 떡국 재료까지\"…롯데마트, 신년 첫 통큰데이 진행",
-      "url": "https://n.news.naver.com/mnews/article/421/0009371497"
+      "title": "전국 주택 인허가 80% 급감···서울 임대차 70%는 월세",
+      "url": "https://n.news.naver.com/mnews/article/032/0003492372"
     },
     {
-      "title": "부산 롯데백화점 4개점 새해 첫 정기세일, 1월2~17일",
-      "url": "https://n.news.naver.com/mnews/article/003/0014414180"
+      "title": "근로장려금 최대 360만원, 월세세액공제 연간 1400만원까지[경제분야 2027 달라지는 점]",
+      "url": "https://n.news.naver.com/mnews/article/032/0003492384"
     },
     {
-      "title": "NH-Amundi자산운용, 신용인 신임 대표이사 선임",
-      "url": "https://n.news.naver.com/mnews/article/277/0005862388"
+      "title": "②'K-코인베이스' 물건너가나[네이버·두나무 빅딜 제동]",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053897"
     },
     {
-      "title": "비트코인 4만8000달러선 턱걸이… 주요 가상자산 일제히 하락",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214764"
+      "title": "‘커피믹스 아버지’ 김재명 동서 명예회장 별세…향년 104",
+      "url": "https://n.news.naver.com/mnews/article/028/0002839309"
     },
     {
-      "title": "LG전자, Z세대가 그린 미래…집안일은 AI에",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432643"
+      "title": "세금 뒤늦게 내도 가산세 75% 감면·자산 2조 상장사 전자주총 의무화[새해바뀌는것]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862976"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5154.36,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 768.03,
+      "value": 761.8,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24936.33,
-      "change": -154.3,
-      "change_pct": -0.61
+      "value": 24729.82,
+      "change": -206.51,
+      "change_pct": -0.83
     },
     "usdkrw": {
-      "value": 1336.18,
-      "change": -0.96,
-      "change_pct": -0.07
+      "value": 1332.78,
+      "change": 2.23,
+      "change_pct": 0.17
     }
   },
   "gold": {
@@ -69,6 +69,6 @@
     "change": -43.2,
     "change_pct": -1.2
   },
-  "updated": "2026-12-30 10:49",
+  "updated": "2026-12-31 10:34",
   "error": null
 }
