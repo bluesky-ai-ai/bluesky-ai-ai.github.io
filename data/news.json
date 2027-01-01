@@ -1,66 +1,66 @@
 {
   "news": [
     {
-      "title": "조현준 효성 회장 “2027년 AI 선도 원년”…새 인재상 ‘AI 에이스’ 제시",
-      "url": "https://n.news.naver.com/mnews/article/009/0005785144"
+      "title": "작년 수출 1조1931억弗 역대 최대…사상 첫 세계 4위 전망(1보)",
+      "url": "https://n.news.naver.com/mnews/article/003/0014418960"
     },
     {
-      "title": "태릉CC 세계유산영향평가 완료…지구지정 내년 3월보다 앞당긴다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005626545"
+      "title": "서울서 1만원으로 먹을 수 있는 외식 메뉴는 3개뿐…가격 상승률 1위 김밥",
+      "url": "https://n.news.naver.com/mnews/article/032/0003492606"
     },
     {
-      "title": "대구 올해 소비자물가 2.5% 상승…3년래 최고",
-      "url": "https://n.news.naver.com/mnews/article/421/0009374038"
+      "title": "효성 조현준 “정작 우리는 달라지지 않았다”…새 인재상 ‘AI 에이스’ 제시",
+      "url": "https://n.news.naver.com/mnews/article/020/0003773804"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012323420"
+      "url": "https://n.news.naver.com/mnews/article/422/0000941452"
     },
     {
-      "title": "무신사, 일본 팝업에 23만명 방문… 내년 오프라인 사업 본격화",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214878"
+      "title": "휘발유 최고가격제 10개월 만에 해제…경유·등유는 유지",
+      "url": "https://n.news.naver.com/mnews/article/215/0001278133"
     },
     {
-      "title": "전국 주택 인허가 80% 급감···서울 임대차 70%는 월세",
-      "url": "https://n.news.naver.com/mnews/article/032/0003492372"
+      "title": "화장품 사업 복귀하더니 470억 건물 매입…'스타일난다' 김소희, 성수동 낙점한 이유",
+      "url": "https://n.news.naver.com/mnews/article/277/0005863114"
     },
     {
-      "title": "근로장려금 최대 360만원, 월세세액공제 연간 1400만원까지[경제분야 2027 달라지는 점]",
-      "url": "https://n.news.naver.com/mnews/article/032/0003492384"
+      "title": "'잠실5단지 상가' 기준시가 3년째 1위…오피스텔은 'ASTY 논현'",
+      "url": "https://n.news.naver.com/mnews/article/123/0002397252"
     },
     {
-      "title": "②'K-코인베이스' 물건너가나[네이버·두나무 빅딜 제동]",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053897"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012323922"
     },
     {
-      "title": "‘커피믹스 아버지’ 김재명 동서 명예회장 별세…향년 104",
-      "url": "https://n.news.naver.com/mnews/article/028/0002839309"
+      "title": "정용진, 트럼프·머스크 만난다…美 첨단산업 투자 논의",
+      "url": "https://n.news.naver.com/mnews/article/215/0001278110"
     },
     {
-      "title": "세금 뒤늦게 내도 가산세 75% 감면·자산 2조 상장사 전자주총 의무화[새해바뀌는것]",
-      "url": "https://n.news.naver.com/mnews/article/277/0005862976"
+      "title": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감",
+      "url": "https://n.news.naver.com/mnews/article/030/0003502856"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5177.8,
+      "change": -60.64,
+      "change_pct": -1.16
     },
     "kosdaq": {
-      "value": 761.8,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 779.11,
+      "change": 17.31,
+      "change_pct": 2.27
     },
     "nasdaq": {
-      "value": 24729.82,
-      "change": -206.51,
-      "change_pct": -0.83
+      "value": 24493.17,
+      "change": -236.65,
+      "change_pct": -0.96
     },
     "usdkrw": {
-      "value": 1332.78,
-      "change": 2.23,
-      "change_pct": 0.17
+      "value": 1333.61,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
@@ -69,6 +69,6 @@
     "change": -43.2,
     "change_pct": -1.2
   },
-  "updated": "2026-12-31 10:34",
+  "updated": "2027-01-01 10:50",
   "error": null
 }
